@@ -1,0 +1,61 @@
+# US LLC formation services: prices for founders outside the US
+
+What 15 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-11-30.
+
+Maintained by [LLCformation.Now](https://llcformation.now/services?utm_source=github&utm_medium=dataset), which adds these up with each state's own fees for founders who live outside the US. The states' fees are a dataset of their own: [us-state-llc-fees](https://github.com/founden-bot/us-state-llc-fees).
+
+## Files
+
+- `formation-services.csv`: one row per service.
+- `formation-services.json`: the same rows.
+
+## How a total is added up
+
+Year one is the state's filing fee and the first year of its report and any tax owed whatever the income, the service's cheapest plan by list price, its registered agent for the first year, and the EIN for a founder without a US Social Security number (free from the IRS by phone or fax when the plan does not include it). Each year after is the state's yearly fees, a plan that renews and the agent's renewal. A price the service does not publish leaves the total empty rather than guessed.
+
+## A Wyoming LLC, founder without an SSN
+
+| Service | Takes founders abroad | Year one | Each year after |
+|---|---|---|---|
+| [Bizee (formerly Incfile)](https://llcformation.now/services/bizee?utm_source=github&utm_medium=dataset) | yes | $160 | $209 |
+| [Inc Authority](https://llcformation.now/services/inc-authority?utm_source=github&utm_medium=dataset) | not stated | $160 | $309 |
+| [Northwest Registered Agent](https://llcformation.now/services/northwest?utm_source=github&utm_medium=dataset) | not stated | $199 | not stated |
+| [Zenind](https://llcformation.now/services/zenind?utm_source=github&utm_medium=dataset) | yes | $259 | $159 |
+| [MyCompanyWorks](https://llcformation.now/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $338 | $159 |
+| [Tailor Brands](https://llcformation.now/services/tailor-brands?utm_source=github&utm_medium=dataset) | yes | $359 | $259 |
+| [ZenBusiness](https://llcformation.now/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $359 | $259 |
+| [LegalZoom](https://llcformation.now/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $409 | $309 |
+| [Harbor Compliance](https://llcformation.now/services/harbor-compliance?utm_source=github&utm_medium=dataset) | not stated | $418 | $219 |
+| [Rocket Lawyer](https://llcformation.now/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $434 | $334 |
+| [doola](https://llcformation.now/services/doola?utm_source=github&utm_medium=dataset) | yes | $457 | $357 |
+| [Firstbase](https://llcformation.now/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $558 | $359 |
+
+## A Delaware C-corp, founder without an SSN
+
+| Service | Takes founders abroad | Year one | Each year after |
+|---|---|---|---|
+| [Inc Authority](https://llcformation.now/services/inc-authority?utm_source=github&utm_medium=dataset) | not stated | $334 | $474 |
+| [Zenind](https://llcformation.now/services/zenind?utm_source=github&utm_medium=dataset) | yes | $433 | $324 |
+| [MyCompanyWorks](https://llcformation.now/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $512 | $324 |
+| [ZenBusiness](https://llcformation.now/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $533 | $424 |
+| [LegalZoom](https://llcformation.now/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $583 | $474 |
+| [Harbor Compliance](https://llcformation.now/services/harbor-compliance?utm_source=github&utm_medium=dataset) | not stated | $592 | $384 |
+| [Rocket Lawyer](https://llcformation.now/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $608 | $499 |
+| [doola](https://llcformation.now/services/doola?utm_source=github&utm_medium=dataset) | yes | $631 | $522 |
+| [Clerky](https://llcformation.now/services/clerky?utm_source=github&utm_medium=dataset) | yes | $652 | not stated |
+| [Stripe Atlas](https://llcformation.now/services/stripe-atlas?utm_source=github&utm_medium=dataset) | yes | $725 | $325 |
+| [Firstbase](https://llcformation.now/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $732 | $524 |
+
+## Two services side by side
+
+[doola vs Firstbase](https://llcformation.now/formation-services/doola-vs-firstbase?utm_source=github&utm_medium=dataset), [Stripe Atlas vs Firstbase](https://llcformation.now/formation-services/stripe-atlas-vs-firstbase?utm_source=github&utm_medium=dataset), [Stripe Atlas vs doola](https://llcformation.now/formation-services/stripe-atlas-vs-doola?utm_source=github&utm_medium=dataset), [Zenind vs doola](https://llcformation.now/formation-services/zenind-vs-doola?utm_source=github&utm_medium=dataset), [Zenind vs Firstbase](https://llcformation.now/formation-services/zenind-vs-firstbase?utm_source=github&utm_medium=dataset), [Tailor Brands vs ZenBusiness](https://llcformation.now/formation-services/tailor-brands-vs-zenbusiness?utm_source=github&utm_medium=dataset), [Bizee vs ZenBusiness](https://llcformation.now/formation-services/bizee-vs-zenbusiness?utm_source=github&utm_medium=dataset), [ZenBusiness vs LegalZoom](https://llcformation.now/formation-services/zenbusiness-vs-legalzoom?utm_source=github&utm_medium=dataset).
+
+## Updates
+
+Prices change, and sales come and go (a sale price is not what is compared: the list price is). Each service is read again at least weekly while its price decides a list, and this repository follows.
+
+## License
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.Now (llcformation.now)".
+
+LLCformation.Now compares published fees and prices. It is not a law firm, an accountant or a registered agent, and nothing here is legal or tax advice. It earns a referral fee from some of these services (Tailor Brands and Zenind today); the tables are sorted by cost and the data is the same either way.
