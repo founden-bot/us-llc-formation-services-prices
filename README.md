@@ -50,6 +50,30 @@ Year one is the state's filing fee and the first year of its report and any tax 
 
 [doola vs Firstbase](https://llcformation.now/formation-services/doola-vs-firstbase?utm_source=github&utm_medium=dataset), [Stripe Atlas vs Firstbase](https://llcformation.now/formation-services/stripe-atlas-vs-firstbase?utm_source=github&utm_medium=dataset), [Stripe Atlas vs doola](https://llcformation.now/formation-services/stripe-atlas-vs-doola?utm_source=github&utm_medium=dataset), [Zenind vs doola](https://llcformation.now/formation-services/zenind-vs-doola?utm_source=github&utm_medium=dataset), [Zenind vs Firstbase](https://llcformation.now/formation-services/zenind-vs-firstbase?utm_source=github&utm_medium=dataset), [Tailor Brands vs ZenBusiness](https://llcformation.now/formation-services/tailor-brands-vs-zenbusiness?utm_source=github&utm_medium=dataset), [Bizee vs ZenBusiness](https://llcformation.now/formation-services/bizee-vs-zenbusiness?utm_source=github&utm_medium=dataset), [ZenBusiness vs LegalZoom](https://llcformation.now/formation-services/zenbusiness-vs-legalzoom?utm_source=github&utm_medium=dataset).
 
+## In other languages
+
+The same services, priced for a Wyoming LLC, in the reader's language:
+
+- Español: [Cuánto cuesta abrir una LLC en Estados Unidos](https://llcformation.now/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=dataset)
+- Português: [Quanto custa abrir uma LLC nos EUA](https://llcformation.now/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=dataset)
+- Deutsch: [Was eine US-LLC kostet](https://llcformation.now/de/us-llc-gruenden-kosten?utm_source=github&utm_medium=dataset)
+- Français: [Combien coûte une LLC aux USA](https://llcformation.now/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=dataset)
+- 中文: [在美国注册LLC要多少钱](https://llcformation.now/zh/meiguo-llc-zhuce-feiyong?utm_source=github&utm_medium=dataset)
+- Türkçe: [ABD'de LLC kurma maliyeti](https://llcformation.now/tr/abd-llc-kurma-maliyeti?utm_source=github&utm_medium=dataset)
+- العربية: [تكلفة تأسيس شركة LLC في أمريكا](https://llcformation.now/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset)
+- Tiếng Việt: [Chi phí thành lập LLC tại Mỹ](https://llcformation.now/vi/chi-phi-thanh-lap-llc-tai-my?utm_source=github&utm_medium=dataset)
+- 日本語: [アメリカでLLCを設立する費用](https://llcformation.now/ja/america-llc-setsuritsu-hiyou?utm_source=github&utm_medium=dataset)
+- 한국어: [미국 LLC 설립 비용](https://llcformation.now/ko/miguk-llc-seollip-biyong?utm_source=github&utm_medium=dataset)
+- Bahasa Indonesia: [Biaya mendirikan LLC di Amerika](https://llcformation.now/id/biaya-mendirikan-llc-di-amerika?utm_source=github&utm_medium=dataset)
+- Русский: [Сколько стоит открыть LLC в США](https://llcformation.now/ru/skolko-stoit-otkryt-llc-v-ssha?utm_source=github&utm_medium=dataset)
+- Українська: [Скільки коштує відкрити LLC у США](https://llcformation.now/uk/skilky-koshtuye-vidkryty-llc-u-ssha?utm_source=github&utm_medium=dataset)
+- Italiano: [Quanto costa aprire una LLC in America](https://llcformation.now/it/aprire-llc-in-america-costi?utm_source=github&utm_medium=dataset)
+- Polski: [Ile kosztuje założenie LLC w USA](https://llcformation.now/pl/ile-kosztuje-zalozenie-llc-w-usa?utm_source=github&utm_medium=dataset)
+- Nederlands: [Wat kost een LLC oprichten in Amerika](https://llcformation.now/nl/llc-oprichten-in-amerika-kosten?utm_source=github&utm_medium=dataset)
+- हिन्दी: [अमेरिका में LLC खोलने का खर्च](https://llcformation.now/hi/america-mein-llc-kholne-ka-kharch?utm_source=github&utm_medium=dataset)
+- বাংলা: [আমেরিকায় LLC খোলার খরচ](https://llcformation.now/bn/america-te-llc-kholar-khoroch?utm_source=github&utm_medium=dataset)
+- اردو: [امریکہ میں LLC بنانے کی لاگت](https://llcformation.now/ur/america-mein-llc-banane-ki-lagat?utm_source=github&utm_medium=dataset)
+
 ## Updates
 
 Prices change, and sales come and go (a sale price is not what is compared: the list price is). Each service is read again at least weekly while its price decides a list, and this repository follows.
