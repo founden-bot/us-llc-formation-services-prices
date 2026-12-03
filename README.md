@@ -2,7 +2,7 @@
 
 What 15 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-11-30.
 
-Maintained by [LLCformation.Now](https://llcformation.now/services?utm_source=github&utm_medium=dataset), which adds these up with each state's own fees for founders who live outside the US. The states' fees are a dataset of their own: [us-state-llc-fees](https://github.com/founden-bot/us-state-llc-fees).
+Maintained by [LLCformation.cc](https://llcformation.cc/services?utm_source=github&utm_medium=dataset), which adds these up with each state's own fees for founders who live outside the US. The states' fees are a dataset of their own: [us-state-llc-fees](https://github.com/founden-bot/us-state-llc-fees).
 
 ## Files
 
@@ -17,18 +17,18 @@ Year one is the state's filing fee and the first year of its report and any tax 
 
 | Service | Takes founders abroad | Year one | Each year after |
 |---|---|---|---|
-| [Bizee (formerly Incfile)](https://llcformation.now/services/bizee?utm_source=github&utm_medium=dataset) | yes | $160 | $209 |
-| [Inc Authority](https://llcformation.now/services/inc-authority?utm_source=github&utm_medium=dataset) | not stated | $160 | $309 |
-| [Northwest Registered Agent](https://llcformation.now/services/northwest?utm_source=github&utm_medium=dataset) | not stated | $199 | not stated |
-| [Zenind](https://llcformation.now/services/zenind?utm_source=github&utm_medium=dataset) | yes | $259 | $159 |
-| [MyCompanyWorks](https://llcformation.now/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $338 | $159 |
-| [Tailor Brands](https://llcformation.now/services/tailor-brands?utm_source=github&utm_medium=dataset) | yes | $359 | $259 |
-| [ZenBusiness](https://llcformation.now/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $359 | $259 |
-| [LegalZoom](https://llcformation.now/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $409 | $309 |
-| [Harbor Compliance](https://llcformation.now/services/harbor-compliance?utm_source=github&utm_medium=dataset) | not stated | $418 | $219 |
-| [Rocket Lawyer](https://llcformation.now/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $434 | $334 |
-| [doola](https://llcformation.now/services/doola?utm_source=github&utm_medium=dataset) | yes | $457 | $357 |
-| [Firstbase](https://llcformation.now/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $558 | $359 |
+| [Bizee (formerly Incfile)](https://llcformation.cc/services/bizee?utm_source=github&utm_medium=dataset) | yes | $160 | $209 |
+| [Inc Authority](https://llcformation.cc/services/inc-authority?utm_source=github&utm_medium=dataset) | not stated | $160 | $309 |
+| [Northwest Registered Agent](https://llcformation.cc/services/northwest?utm_source=github&utm_medium=dataset) | not stated | $199 | not stated |
+| [Zenind](https://llcformation.cc/services/zenind?utm_source=github&utm_medium=dataset) | yes | $259 | $159 |
+| [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $338 | $159 |
+| [Tailor Brands](https://llcformation.cc/services/tailor-brands?utm_source=github&utm_medium=dataset) | yes | $359 | $259 |
+| [ZenBusiness](https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $359 | $259 |
+| [LegalZoom](https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $409 | $309 |
+| [Harbor Compliance](https://llcformation.cc/services/harbor-compliance?utm_source=github&utm_medium=dataset) | not stated | $418 | $219 |
+| [Rocket Lawyer](https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $434 | $334 |
+| [doola](https://llcformation.cc/services/doola?utm_source=github&utm_medium=dataset) | yes | $457 | $357 |
+| [Firstbase](https://llcformation.cc/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $558 | $359 |
 
 ## Abrir una LLC en EE. UU. desde México
 
@@ -36,49 +36,59 @@ La tabla anterior usa el plan más barato de cada proveedor. Si ya decidiste abr
 
 Consulta la [comparación de Wyoming y Delaware para fundadores en México](https://llcformation.cc/es/comparar/wyoming-vs-delaware?utm_source=github&utm_medium=dataset&utm_campaign=mx-llc#desde-mexico) para ver el costo del primer año y de la renovación por separado, con una cotización del plan Standard. LLCformation.cc mantiene este dataset y puede recibir una comisión si contratas a través de su sitio.
 
+## Abrir uma LLC ou C-corp nos EUA a partir do Brasil
+
+Para fundadores no Brasil que prestam serviços ou operam SaaS sem equipe nos EUA, o custo de manutenção pesa mais do que o preço de abertura. O guia em português compara Wyoming LLC e Delaware C-corp (inclusive Zenind Standard com preparação de EIN sem SSN e o plano anual da doola), além do Formulário 5472 e da atenção às regras brasileiras para empresas no exterior.
+
+Veja o [guia para abrir empresa nos EUA a partir do Brasil](https://llcformation.cc/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=dataset&utm_campaign=br-llc#formacao-brasil). LLCformation.cc mantém este dataset e pode receber uma comissão de indicação se você contratar por um dos provedores listados.
+
+## Using Stripe from an unsupported country (25 countries)
+
+Stripe's Global availability page lists 51 supported countries as of 2 December 2026. For founders outside that list (including Pakistan, Argentina, Colombia, Türkiye, Vietnam, Egypt, the Philippines, mainland China, Ukraine, and Bangladesh), LLCformation.cc publishes country-by-country US LLC cost breakdowns with every state fee and formation service total: [Using Stripe from an unsupported country](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global).
+
 ## A Delaware C-corp, founder without an SSN
 
 | Service | Takes founders abroad | Year one | Each year after |
 |---|---|---|---|
-| [Inc Authority](https://llcformation.now/services/inc-authority?utm_source=github&utm_medium=dataset) | not stated | $334 | $474 |
-| [Zenind](https://llcformation.now/services/zenind?utm_source=github&utm_medium=dataset) | yes | $433 | $324 |
-| [MyCompanyWorks](https://llcformation.now/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $512 | $324 |
-| [ZenBusiness](https://llcformation.now/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $533 | $424 |
-| [LegalZoom](https://llcformation.now/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $583 | $474 |
-| [Harbor Compliance](https://llcformation.now/services/harbor-compliance?utm_source=github&utm_medium=dataset) | not stated | $592 | $384 |
-| [Rocket Lawyer](https://llcformation.now/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $608 | $499 |
-| [doola](https://llcformation.now/services/doola?utm_source=github&utm_medium=dataset) | yes | $631 | $522 |
-| [Clerky](https://llcformation.now/services/clerky?utm_source=github&utm_medium=dataset) | yes | $652 | not stated |
-| [Stripe Atlas](https://llcformation.now/services/stripe-atlas?utm_source=github&utm_medium=dataset) | yes | $725 | $325 |
-| [Firstbase](https://llcformation.now/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $732 | $524 |
+| [Inc Authority](https://llcformation.cc/services/inc-authority?utm_source=github&utm_medium=dataset) | not stated | $334 | $474 |
+| [Zenind](https://llcformation.cc/services/zenind?utm_source=github&utm_medium=dataset) | yes | $433 | $324 |
+| [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $512 | $324 |
+| [ZenBusiness](https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $533 | $424 |
+| [LegalZoom](https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $583 | $474 |
+| [Harbor Compliance](https://llcformation.cc/services/harbor-compliance?utm_source=github&utm_medium=dataset) | not stated | $592 | $384 |
+| [Rocket Lawyer](https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $608 | $499 |
+| [doola](https://llcformation.cc/services/doola?utm_source=github&utm_medium=dataset) | yes | $631 | $522 |
+| [Clerky](https://llcformation.cc/services/clerky?utm_source=github&utm_medium=dataset) | yes | $652 | not stated |
+| [Stripe Atlas](https://llcformation.cc/services/stripe-atlas?utm_source=github&utm_medium=dataset) | yes | $725 | $325 |
+| [Firstbase](https://llcformation.cc/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $732 | $524 |
 
 ## Two services side by side
 
-[doola vs Firstbase](https://llcformation.now/formation-services/doola-vs-firstbase?utm_source=github&utm_medium=dataset), [Stripe Atlas vs Firstbase](https://llcformation.now/formation-services/stripe-atlas-vs-firstbase?utm_source=github&utm_medium=dataset), [Stripe Atlas vs doola](https://llcformation.now/formation-services/stripe-atlas-vs-doola?utm_source=github&utm_medium=dataset), [Zenind vs doola](https://llcformation.now/formation-services/zenind-vs-doola?utm_source=github&utm_medium=dataset), [Zenind vs Firstbase](https://llcformation.now/formation-services/zenind-vs-firstbase?utm_source=github&utm_medium=dataset), [Tailor Brands vs ZenBusiness](https://llcformation.now/formation-services/tailor-brands-vs-zenbusiness?utm_source=github&utm_medium=dataset), [Bizee vs ZenBusiness](https://llcformation.now/formation-services/bizee-vs-zenbusiness?utm_source=github&utm_medium=dataset), [ZenBusiness vs LegalZoom](https://llcformation.now/formation-services/zenbusiness-vs-legalzoom?utm_source=github&utm_medium=dataset).
+[doola vs Firstbase](https://llcformation.cc/formation-services/doola-vs-firstbase?utm_source=github&utm_medium=dataset), [Stripe Atlas vs Firstbase](https://llcformation.cc/formation-services/stripe-atlas-vs-firstbase?utm_source=github&utm_medium=dataset), [Stripe Atlas vs doola](https://llcformation.cc/formation-services/stripe-atlas-vs-doola?utm_source=github&utm_medium=dataset), [Zenind vs doola](https://llcformation.cc/formation-services/zenind-vs-doola?utm_source=github&utm_medium=dataset), [Zenind vs Firstbase](https://llcformation.cc/formation-services/zenind-vs-firstbase?utm_source=github&utm_medium=dataset), [Tailor Brands vs ZenBusiness](https://llcformation.cc/formation-services/tailor-brands-vs-zenbusiness?utm_source=github&utm_medium=dataset), [Bizee vs ZenBusiness](https://llcformation.cc/formation-services/bizee-vs-zenbusiness?utm_source=github&utm_medium=dataset), [ZenBusiness vs LegalZoom](https://llcformation.cc/formation-services/zenbusiness-vs-legalzoom?utm_source=github&utm_medium=dataset).
 
 ## In other languages
 
 The same services, priced for a Wyoming LLC, in the reader's language:
 
-- Español: [Cuánto cuesta abrir una LLC en Estados Unidos](https://llcformation.now/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=dataset)
-- Português: [Quanto custa abrir uma LLC nos EUA](https://llcformation.now/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=dataset)
-- Deutsch: [Was eine US-LLC kostet](https://llcformation.now/de/us-llc-gruenden-kosten?utm_source=github&utm_medium=dataset)
-- Français: [Combien coûte une LLC aux USA](https://llcformation.now/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=dataset)
-- 中文: [在美国注册LLC要多少钱](https://llcformation.now/zh/meiguo-llc-zhuce-feiyong?utm_source=github&utm_medium=dataset)
-- Türkçe: [ABD'de LLC kurma maliyeti](https://llcformation.now/tr/abd-llc-kurma-maliyeti?utm_source=github&utm_medium=dataset)
-- العربية: [تكلفة تأسيس شركة LLC في أمريكا](https://llcformation.now/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset)
-- Tiếng Việt: [Chi phí thành lập LLC tại Mỹ](https://llcformation.now/vi/chi-phi-thanh-lap-llc-tai-my?utm_source=github&utm_medium=dataset)
-- 日本語: [アメリカでLLCを設立する費用](https://llcformation.now/ja/america-llc-setsuritsu-hiyou?utm_source=github&utm_medium=dataset)
-- 한국어: [미국 LLC 설립 비용](https://llcformation.now/ko/miguk-llc-seollip-biyong?utm_source=github&utm_medium=dataset)
-- Bahasa Indonesia: [Biaya mendirikan LLC di Amerika](https://llcformation.now/id/biaya-mendirikan-llc-di-amerika?utm_source=github&utm_medium=dataset)
-- Русский: [Сколько стоит открыть LLC в США](https://llcformation.now/ru/skolko-stoit-otkryt-llc-v-ssha?utm_source=github&utm_medium=dataset)
-- Українська: [Скільки коштує відкрити LLC у США](https://llcformation.now/uk/skilky-koshtuye-vidkryty-llc-u-ssha?utm_source=github&utm_medium=dataset)
-- Italiano: [Quanto costa aprire una LLC in America](https://llcformation.now/it/aprire-llc-in-america-costi?utm_source=github&utm_medium=dataset)
-- Polski: [Ile kosztuje założenie LLC w USA](https://llcformation.now/pl/ile-kosztuje-zalozenie-llc-w-usa?utm_source=github&utm_medium=dataset)
-- Nederlands: [Wat kost een LLC oprichten in Amerika](https://llcformation.now/nl/llc-oprichten-in-amerika-kosten?utm_source=github&utm_medium=dataset)
-- हिन्दी: [अमेरिका में LLC खोलने का खर्च](https://llcformation.now/hi/america-mein-llc-kholne-ka-kharch?utm_source=github&utm_medium=dataset)
-- বাংলা: [আমেরিকায় LLC খোলার খরচ](https://llcformation.now/bn/america-te-llc-kholar-khoroch?utm_source=github&utm_medium=dataset)
-- اردو: [امریکہ میں LLC بنانے کی لاگت](https://llcformation.now/ur/america-mein-llc-banane-ki-lagat?utm_source=github&utm_medium=dataset)
+- Español: [Cuánto cuesta abrir una LLC en Estados Unidos](https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=dataset)
+- Português: [Quanto custa abrir uma LLC nos EUA](https://llcformation.cc/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=dataset)
+- Deutsch: [Was eine US-LLC kostet](https://llcformation.cc/de/us-llc-gruenden-kosten?utm_source=github&utm_medium=dataset)
+- Français: [Combien coûte une LLC aux USA](https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=dataset)
+- 中文: [在美国注册LLC要多少钱](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong?utm_source=github&utm_medium=dataset)
+- Türkçe: [ABD'de LLC kurma maliyeti](https://llcformation.cc/tr/abd-llc-kurma-maliyeti?utm_source=github&utm_medium=dataset)
+- العربية: [تكلفة تأسيس شركة LLC في أمريكا](https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset)
+- Tiếng Việt: [Chi phí thành lập LLC tại Mỹ](https://llcformation.cc/vi/chi-phi-thanh-lap-llc-tai-my?utm_source=github&utm_medium=dataset)
+- 日本語: [アメリカでLLCを設立する費用](https://llcformation.cc/ja/america-llc-setsuritsu-hiyou?utm_source=github&utm_medium=dataset)
+- 한국어: [미국 LLC 설립 비용](https://llcformation.cc/ko/miguk-llc-seollip-biyong?utm_source=github&utm_medium=dataset)
+- Bahasa Indonesia: [Biaya mendirikan LLC di Amerika](https://llcformation.cc/id/biaya-mendirikan-llc-di-amerika?utm_source=github&utm_medium=dataset)
+- Русский: [Сколько стоит открыть LLC в США](https://llcformation.cc/ru/skolko-stoit-otkryt-llc-v-ssha?utm_source=github&utm_medium=dataset)
+- Українська: [Скільки коштує відкрити LLC у США](https://llcformation.cc/uk/skilky-koshtuye-vidkryty-llc-u-ssha?utm_source=github&utm_medium=dataset)
+- Italiano: [Quanto costa aprire una LLC in America](https://llcformation.cc/it/aprire-llc-in-america-costi?utm_source=github&utm_medium=dataset)
+- Polski: [Ile kosztuje założenie LLC w USA](https://llcformation.cc/pl/ile-kosztuje-zalozenie-llc-w-usa?utm_source=github&utm_medium=dataset)
+- Nederlands: [Wat kost een LLC oprichten in Amerika](https://llcformation.cc/nl/llc-oprichten-in-amerika-kosten?utm_source=github&utm_medium=dataset)
+- हिन्दी: [अमेरिका में LLC खोलने का खर्च](https://llcformation.cc/hi/america-mein-llc-kholne-ka-kharch?utm_source=github&utm_medium=dataset)
+- বাংলা: [আমেরিকায় LLC খোলার খরচ](https://llcformation.cc/bn/america-te-llc-kholar-khoroch?utm_source=github&utm_medium=dataset)
+- اردو: [امریکہ میں LLC بنانے کی لاگت](https://llcformation.cc/ur/america-mein-llc-banane-ki-lagat?utm_source=github&utm_medium=dataset)
 
 ## Updates
 
@@ -86,6 +96,6 @@ Prices change, and sales come and go (a sale price is not what is compared: the 
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.Now (llcformation.now)".
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.now)".
 
-LLCformation.Now compares published fees and prices. It is not a law firm, an accountant or a registered agent, and nothing here is legal or tax advice. It earns a referral fee from some of these services (Tailor Brands and Zenind today); the tables are sorted by cost and the data is the same either way.
+LLCformation.cc compares published fees and prices. It is not a law firm, an accountant or a registered agent, and nothing here is legal or tax advice. It earns a referral fee from some of these services (Tailor Brands and Zenind today); the tables are sorted by cost and the data is the same either way.
