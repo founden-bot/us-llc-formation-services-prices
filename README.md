@@ -8,6 +8,8 @@ Maintained by [LLCformation.cc](https://llcformation.cc/services?utm_source=gith
 
 - `formation-services.csv`: one row per service.
 - `formation-services.json`: the same rows.
+- `stripe-unsupported-countries.csv`: 25 non-sanctioned countries absent from Stripe's Global availability page (read 2 Dec 2026), with US LLC year-one costs and country guide URLs.
+- `stripe-unsupported-countries.json`: the same 25 countries plus all 51 countries Stripe lists as supported.
 
 ## How a total is added up
 
