@@ -96,6 +96,6 @@ Prices change, and sales come and go (a sale price is not what is compared: the 
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.now)".
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.cc)".
 
 LLCformation.cc compares published fees and prices. It is not a law firm, an accountant or a registered agent, and nothing here is legal or tax advice. It earns a referral fee from some of these services (Tailor Brands and Zenind today); the tables are sorted by cost and the data is the same either way.
