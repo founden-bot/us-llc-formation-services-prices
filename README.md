@@ -30,6 +30,12 @@ Year one is the state's filing fee and the first year of its report and any tax 
 | [doola](https://llcformation.now/services/doola?utm_source=github&utm_medium=dataset) | yes | $457 | $357 |
 | [Firstbase](https://llcformation.now/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $558 | $359 |
 
+## Abrir una LLC en EE. UU. desde México
+
+La tabla anterior usa el plan más barato de cada proveedor. Si ya decidiste abrir una LLC y necesitas que el proveedor prepare tu solicitud de EIN sin un número de Seguro Social de EE. UU., confirma qué plan incluye ese trámite. En Zenind, el plan Standard incluye la preparación del EIN. Al comparar presupuestos, separa el pago inicial de lo que pagarás al estado y al agente registrado cada año.
+
+Consulta la [comparación de Wyoming y Delaware para fundadores en México](https://llcformation.cc/es/comparar/wyoming-vs-delaware?utm_source=github&utm_medium=dataset&utm_campaign=mx-llc#desde-mexico) para ver el costo del primer año y de la renovación por separado, con una cotización del plan Standard. LLCformation.cc mantiene este dataset y puede recibir una comisión si contratas a través de su sitio.
+
 ## A Delaware C-corp, founder without an SSN
 
 | Service | Takes founders abroad | Year one | Each year after |
