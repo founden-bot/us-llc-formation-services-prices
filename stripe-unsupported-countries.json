@@ -1,0 +1,519 @@
+{
+  "read_on": "2026-12-02",
+  "source": "https://stripe.com/en-nl/global",
+  "supported_countries_count": 51,
+  "supported_countries": [
+    {
+      "name": "Australia"
+    },
+    {
+      "name": "Austria"
+    },
+    {
+      "name": "Belgium"
+    },
+    {
+      "name": "Brazil"
+    },
+    {
+      "name": "Bulgaria"
+    },
+    {
+      "name": "Canada"
+    },
+    {
+      "name": "Côte d'Ivoire",
+      "tier": "Extended network"
+    },
+    {
+      "name": "Croatia"
+    },
+    {
+      "name": "Cyprus"
+    },
+    {
+      "name": "Czech Republic"
+    },
+    {
+      "name": "Denmark"
+    },
+    {
+      "name": "Estonia"
+    },
+    {
+      "name": "Finland"
+    },
+    {
+      "name": "France"
+    },
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "Ghana",
+      "tier": "Extended network"
+    },
+    {
+      "name": "Gibraltar"
+    },
+    {
+      "name": "Greece"
+    },
+    {
+      "name": "Hong Kong"
+    },
+    {
+      "name": "Hungary"
+    },
+    {
+      "name": "India",
+      "tier": "Preview"
+    },
+    {
+      "name": "Indonesia",
+      "tier": "Preview"
+    },
+    {
+      "name": "Ireland"
+    },
+    {
+      "name": "Italy"
+    },
+    {
+      "name": "Japan"
+    },
+    {
+      "name": "Kenya",
+      "tier": "Extended network"
+    },
+    {
+      "name": "Latvia"
+    },
+    {
+      "name": "Liechtenstein"
+    },
+    {
+      "name": "Lithuania"
+    },
+    {
+      "name": "Luxembourg"
+    },
+    {
+      "name": "Malaysia"
+    },
+    {
+      "name": "Malta"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "Netherlands"
+    },
+    {
+      "name": "New Zealand"
+    },
+    {
+      "name": "Nigeria",
+      "tier": "Extended network"
+    },
+    {
+      "name": "Norway"
+    },
+    {
+      "name": "Poland"
+    },
+    {
+      "name": "Portugal"
+    },
+    {
+      "name": "Romania"
+    },
+    {
+      "name": "Singapore"
+    },
+    {
+      "name": "Slovakia"
+    },
+    {
+      "name": "Slovenia"
+    },
+    {
+      "name": "South Africa",
+      "tier": "Extended network"
+    },
+    {
+      "name": "Spain"
+    },
+    {
+      "name": "Sweden"
+    },
+    {
+      "name": "Switzerland"
+    },
+    {
+      "name": "Thailand"
+    },
+    {
+      "name": "United Arab Emirates"
+    },
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "United States"
+    }
+  ],
+  "unsupported_countries": [
+    {
+      "country": "Pakistan",
+      "slug": "pakistan",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/pakistan?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ur/america-mein-llc-banane-ki-lagat?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Bangladesh",
+      "slug": "bangladesh",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/bangladesh?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/bn/america-te-llc-kholar-khoroch?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Egypt",
+      "slug": "egypt",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/egypt?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Türkiye",
+      "slug": "turkey",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/turkey?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/tr/abd-llc-kurma-maliyeti?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Argentina",
+      "slug": "argentina",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/argentina?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Colombia",
+      "slug": "colombia",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/colombia?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Peru",
+      "slug": "peru",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/peru?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Chile",
+      "slug": "chile",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/chile?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Ecuador",
+      "slug": "ecuador",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/ecuador?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Vietnam",
+      "slug": "vietnam",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/vietnam?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/vi/chi-phi-thanh-lap-llc-tai-my?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Philippines",
+      "slug": "philippines",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/philippines?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "",
+      "note": ""
+    },
+    {
+      "country": "South Korea",
+      "slug": "south-korea",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/south-korea?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ko/miguk-llc-seollip-biyong?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Mainland China",
+      "slug": "china",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/china?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": "Stripe lists Hong Kong on its Global availability page, not mainland China."
+    },
+    {
+      "country": "Taiwan",
+      "slug": "taiwan",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/taiwan?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Morocco",
+      "slug": "morocco",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/morocco?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Algeria",
+      "slug": "algeria",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/algeria?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Tunisia",
+      "slug": "tunisia",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/tunisia?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Jordan",
+      "slug": "jordan",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/jordan?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/saudi-arabia?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Ukraine",
+      "slug": "ukraine",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/ukraine?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/uk/skilky-koshtuye-vidkryty-llc-u-ssha?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Kazakhstan",
+      "slug": "kazakhstan",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/kazakhstan?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ru/skolko-stoit-otkryt-llc-v-ssha?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Uzbekistan",
+      "slug": "uzbekistan",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/uzbekistan?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "https://llcformation.cc/ru/skolko-stoit-otkryt-llc-v-ssha?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "note": ""
+    },
+    {
+      "country": "Serbia",
+      "slug": "serbia",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/serbia?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "",
+      "note": ""
+    },
+    {
+      "country": "Sri Lanka",
+      "slug": "sri-lanka",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/sri-lanka?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "",
+      "note": ""
+    },
+    {
+      "country": "Nepal",
+      "slug": "nepal",
+      "stripe_listed_supported": false,
+      "stripe_read_on": "2026-12-02",
+      "stripe_source": "https://stripe.com/en-nl/global",
+      "wyoming_llc_diy_year_one_usd": 259,
+      "wyoming_llc_diy_yearly_usd": 159,
+      "delaware_llc_state_year_one_usd": 510,
+      "lowest_registered_agent_usd": 99,
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/nepal?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global",
+      "native_language_guide_url": "",
+      "note": ""
+    }
+  ]
+}
