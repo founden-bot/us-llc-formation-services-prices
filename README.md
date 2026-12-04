@@ -1,6 +1,6 @@
 # US LLC formation services: prices for founders outside the US
 
-What 15 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-11-30.
+What 20 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-12-02.
 
 Maintained by [LLCformation.cc](https://llcformation.cc/services?utm_source=github&utm_medium=dataset), which adds these up with each state's own fees for founders who live outside the US. The states' fees are a dataset of their own: [us-state-llc-fees](https://github.com/founden-bot/us-state-llc-fees).
 
