@@ -114,3 +114,10 @@ Prices change, and sales come and go (a sale price is not what is compared: the 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.cc)".
 
 LLCformation.cc compares published fees and prices. It is not a law firm, an accountant or a registered agent, and nothing here is legal or tax advice. It earns a referral fee from some of these services (Tailor Brands and Zenind today); the tables are sorted by cost and the data is the same either way.
+
+## Remote MCP Server & 2027 Guides
+
+- **Public Remote MCP Server (zero-auth Streamable HTTP):** `https://llcformation.cc/api/mcp` (Official MCP Registry: `cc.llcformation/us-llc-fees`, tools: `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`)
+- [DIY vs LLC formation service: real Year-1 & 5-year cost comparison](https://llcformation.cc/diy-vs-llc-formation-service)
+- [2026-2027 US LLC fee & compliance tracker](https://llcformation.cc/llc-fee-changes-2027)
+- [EIN number cost ($0 IRS vs service add-ons)](https://llcformation.cc/ein-number-cost)
