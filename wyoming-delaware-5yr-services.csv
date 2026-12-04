@@ -1,0 +1,21 @@
+service,slug,accepts_non_us,ein_without_ssn,wy_llc_us_yr1,wy_llc_us_5yr,wy_llc_nonus_yr1,wy_llc_nonus_5yr,de_llc_nonus_yr1,de_llc_nonus_5yr,de_corp_nonus_yr1,de_corp_nonus_5yr,read_on,service_url
+"BetterLegal",betterlegal,false,unknown,579,1299,579,1299,929,3009,753,2133,2026-12-01,https://llcformation.cc/services/betterlegal
+"Bizee (formerly Incfile)",bizee,true,unknown,160,996,160,996,510,2706,,,2026-11-30,https://llcformation.cc/services/bizee
+"BizFilings",bizfilings,true,false,259,1419,259,1419,609,3129,433,2253,2026-12-01,https://llcformation.cc/services/bizfilings
+"Clemta",clemta,true,unknown,509,2145,509,2145,859,3855,683,2979,2026-12-01,https://llcformation.cc/services/clemta
+"Clerky",clerky,true,true,,,,,,,652,,2026-11-30,https://llcformation.cc/services/clerky
+"doola",doola,true,true,457,1885,457,1885,807,3595,631,2719,2026-12-02,https://llcformation.cc/services/doola
+"Firstbase",firstbase,true,true,558,1994,558,1994,908,3704,732,2828,2026-11-30,https://llcformation.cc/services/firstbase
+"Harbor Compliance",harbor-compliance,unknown,unknown,418,1294,418,1294,768,3004,592,2128,2026-11-30,https://llcformation.cc/services/harbor-compliance
+"Inc Authority",inc-authority,unknown,unknown,160,1396,160,1396,510,3106,334,2230,2026-11-30,https://llcformation.cc/services/inc-authority
+"LegalZoom",legalzoom,true,true,409,1645,409,1645,759,3355,583,2479,2026-11-30,https://llcformation.cc/services/legalzoom
+"LLC Attorney",llc-attorney,true,true,388.88,1348.4,388.88,1348.4,738.88,3058.4,562.88,2182.4,2026-12-01,https://llcformation.cc/services/llc-attorney
+"MyCompanyWorks",mycompanyworks,true,true,338,974,338,974,688,2684,512,1808,2026-11-30,https://llcformation.cc/services/mycompanyworks
+"New Business Filing",new-business-filing,unknown,unknown,,,,,,,,,2026-12-01,https://llcformation.cc/services/new-business-filing
+"Northwest Registered Agent",northwest,unknown,unknown,199,,199,,549,,,,2026-11-30,https://llcformation.cc/services/northwest
+"Rocket Lawyer",rocket-lawyer,unknown,unknown,434,1770,434,1770,784,3480,608,2604,2026-11-30,https://llcformation.cc/services/rocket-lawyer
+"Stripe Atlas",stripe-atlas,true,true,,,,,900,2900,725,2025,2026-11-30,https://llcformation.cc/services/stripe-atlas
+"Swyft Filings",swyft-filings,true,unknown,,,,,,,,,2026-11-30,https://llcformation.cc/services/swyft-filings
+"Tailor Brands",tailor-brands,true,true,359,1395,359,1395,709,3105,,,2026-11-30,https://llcformation.cc/services/tailor-brands
+"ZenBusiness",zenbusiness,unknown,unknown,359,1395,359,1395,709,3105,533,2229,2026-11-30,https://llcformation.cc/services/zenbusiness
+"Zenind",zenind,true,true,259,895,259,895,609,2605,433,1729,2026-12-02,https://llcformation.cc/services/zenind
