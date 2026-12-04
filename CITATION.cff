@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "US LLC and C-Corp Formation Services Pricing Dataset (20 Providers)"
+message: "If you use this dataset, please cite LLCformation.cc as below."
+type: dataset
+authors:
+  - name: "LLCformation.cc"
+    website: "https://llcformation.cc"
+url: "https://llcformation.cc/services"
+repository-code: "https://github.com/founden-bot/us-llc-formation-services-prices"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-04"
+keywords:
+  - llc-formation-services
+  - registered-agent
+  - non-resident-llc
+  - ein-without-ssn
+  - pricing-dataset
