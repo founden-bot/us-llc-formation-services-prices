@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24844656.svg)](https://doi.org/10.5281/zenodo.24844656)
 
-What 20 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-12-02.
+What 21 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-12-04.
 
 Maintained by [LLCformation.cc](https://llcformation.cc/services?utm_source=github&utm_medium=dataset), which adds these up with each state's own fees for founders who live outside the US. The states' fees are a dataset of their own: [us-state-llc-fees](https://github.com/founden-bot/us-state-llc-fees).
 
@@ -11,7 +11,7 @@ Looking for the 5-year non-resident service comparison? See [Best LLC formation 
 ## Files
 
 - `formation-services.csv`: one row per service.
-- `wyoming-delaware-5yr-services.csv`: side-by-side Year-1 and 5-year totals for Wyoming LLC (US & non-US), Delaware LLC, and Delaware C-corp across all 20 services.
+- `wyoming-delaware-5yr-services.csv`: side-by-side Year-1 and 5-year totals for Wyoming LLC (US & non-US), Delaware LLC, and Delaware C-corp across all 21 services (plus `us-virtual-mailboxes-2027.csv` for US CMRA/virtual business address pricing).
 - `formation-services.json`: the same rows.
 - `stripe-unsupported-countries.csv`: 25 non-sanctioned countries absent from Stripe's Global availability page (read 2 Dec 2026), with US LLC year-one costs and country guide URLs.
 - `stripe-unsupported-countries.json`: the same 25 countries plus all 51 countries Stripe lists as supported.
