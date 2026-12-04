@@ -1,21 +1,22 @@
-slug,name,site,read_on,takes_non_us,cheapest_plan,cheapest_plan_usd,cheapest_plan_billing,registered_agent_first_year,registered_agent_yearly_usd,ein_without_ssn,form_5472_offered,wyoming_llc_year1_usd,wyoming_llc_yearly_usd,wyoming_llc_5yr_usd,delaware_ccorp_year1_usd,delaware_ccorp_yearly_usd,url
-betterlegal,BetterLegal,https://www.betterlegal.com,2026-12-01,False,LLC/Corporation Formation Service,299,one-time,extra,120,,,579,180,1299,753,345,https://llcformation.cc/services/betterlegal?utm_source=github&utm_medium=dataset
-bizee,Bizee (formerly Incfile),https://bizee.com,2026-11-30,True,Basic,0,one-time,included,149,,,160,209,996,,,https://llcformation.cc/services/bizee?utm_source=github&utm_medium=dataset
-bizfilings,BizFilings,https://www.bizfilings.com,2026-12-01,True,LLC formation (from),99,one-time,extra,230,False,,259,290,1419,433,455,https://llcformation.cc/services/bizfilings?utm_source=github&utm_medium=dataset
-clemta,Clemta,https://clemta.com,2026-12-01,True,Essentials,349,per year,included,,,,509,409,2145,683,574,https://llcformation.cc/services/clemta?utm_source=github&utm_medium=dataset
-clerky,Clerky,https://www.clerky.com,2026-11-30,True,Incorporation (Pay Per Use),427,one-time,included,,True,,,,,652,,https://llcformation.cc/services/clerky?utm_source=github&utm_medium=dataset
-doola,doola,https://www.doola.com,2026-12-02,True,Starter,297,per year,included,,True,True,457,357,1885,631,522,https://llcformation.cc/services/doola?utm_source=github&utm_medium=dataset
-firstbase,Firstbase,https://www.firstbase.io,2026-11-30,True,Firstbase Start,99,one-time,extra,299,True,True,558,359,1994,732,524,https://llcformation.cc/services/firstbase?utm_source=github&utm_medium=dataset
-harbor-compliance,Harbor Compliance,https://www.harborcompliance.com,2026-11-30,,LLC formation,99,one-time,extra,159,,,418,219,1294,592,384,https://llcformation.cc/services/harbor-compliance?utm_source=github&utm_medium=dataset
-inc-authority,Inc Authority,https://www.incauthority.com,2026-11-30,,Authority (free formation),0,one-time,included,249,,,160,309,1396,334,474,https://llcformation.cc/services/inc-authority?utm_source=github&utm_medium=dataset
-legalzoom,LegalZoom,https://www.legalzoom.com,2026-11-30,True,Basic,0,one-time,extra,249,True,,409,309,1645,583,474,https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=dataset
-llc-attorney,LLC Attorney,https://llcattorney.com,2026-12-01,True,Starter,49,one-time,extra,179.88,True,,388.88,239.88,1348.4,562.88,404.88,https://llcformation.cc/services/llc-attorney?utm_source=github&utm_medium=dataset
-mycompanyworks,MyCompanyWorks,https://www.mycompanyworks.com,2026-11-30,True,Form an LLC,79,one-time,extra,99,True,,338,159,974,512,324,https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=dataset
-new-business-filing,New Business Filing,https://newbusinessfiling.org,2026-12-01,,Basic,0,one-time,,,,,,,,,,https://llcformation.cc/services/new-business-filing?utm_source=github&utm_medium=dataset
-northwest,Northwest Registered Agent,https://www.northwestregisteredagent.com,2026-11-30,,The Northwest LLC,39,,included,,,,199,,,,,https://llcformation.cc/services/northwest?utm_source=github&utm_medium=dataset
-rocket-lawyer,Rocket Lawyer,https://www.rocketlawyer.com,2026-11-30,,Standard membership,149,per year,extra,125,,,434,334,1770,608,499,https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset
-stripe-atlas,Stripe Atlas,https://stripe.com/atlas,2026-11-30,True,Atlas,500,one-time,included,100,True,,,,,725,325,https://llcformation.cc/services/stripe-atlas?utm_source=github&utm_medium=dataset
-swyft-filings,Swyft Filings,https://www.swyftfilings.com,2026-11-30,True,Basic,0,one-time,extra,,,,,,,,,https://llcformation.cc/services/swyft-filings?utm_source=github&utm_medium=dataset
-tailor-brands,Tailor Brands,https://www.tailorbrands.com,2026-11-30,True,Basic (Lite),0,one-time,extra,199,True,,359,259,1395,,,https://llcformation.cc/services/tailor-brands?utm_source=github&utm_medium=dataset
-zenbusiness,ZenBusiness,https://www.zenbusiness.com,2026-11-30,,Starter,0,one-time,extra,199,,,359,259,1395,533,424,https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset
-zenind,Zenind,https://www.zenind.com,2026-12-02,True,Basic,0,one-time,extra,99,True,,259,159,895,433,324,https://llcformation.cc/services/zenind?utm_source=github&utm_medium=dataset
+slug,name,read_on,cheapest_plan,plan_usd,plan_billing,plus_state_fee,ra_first_year,ra_usd_per_year,ein_without_ssn,form_5472_offered,accepts_non_us,llcformation_url
+betterlegal,BetterLegal,2026-12-01,LLC/Corporation Formation Service,299,one-time,True,extra,120,,,False,https://llcformation.cc/services/betterlegal?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+bizee,Bizee (formerly Incfile),2026-11-30,Basic,0,one-time,True,included,149,,,True,https://llcformation.cc/services/bizee?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+bizfilings,BizFilings,2026-12-01,LLC formation (from),99,one-time,True,extra,230,False,,True,https://llcformation.cc/services/bizfilings?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+clemta,Clemta,2026-12-01,Essentials,349,per year,True,included,,,,True,https://llcformation.cc/services/clemta?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+clerky,Clerky,2026-11-30,Incorporation (Pay Per Use),427,one-time,False,included,,True,,True,https://llcformation.cc/services/clerky?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+doola,doola,2026-12-02,Starter,297,per year,True,included,,True,True,True,https://llcformation.cc/services/doola?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+firstbase,Firstbase,2026-11-30,Firstbase Start,99,one-time,True,extra,299,True,True,True,https://llcformation.cc/services/firstbase?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+harbor-compliance,Harbor Compliance,2026-11-30,LLC formation,99,one-time,True,extra,159,,,,https://llcformation.cc/services/harbor-compliance?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+inc-authority,Inc Authority,2026-11-30,Authority (free formation),0,one-time,True,included,249,,,,https://llcformation.cc/services/inc-authority?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+legalzoom,LegalZoom,2026-11-30,Basic,0,one-time,True,extra,249,True,,True,https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+llc-attorney,LLC Attorney,2026-12-01,Starter,49,one-time,True,extra,179.88,True,,True,https://llcformation.cc/services/llc-attorney?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+mycompanyworks,MyCompanyWorks,2026-11-30,Form an LLC,79,one-time,True,extra,99,True,,True,https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+new-business-filing,New Business Filing,2026-12-01,Basic,0,one-time,True,,,,,,https://llcformation.cc/services/new-business-filing?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+northwest,Northwest Registered Agent,2026-11-30,The Northwest LLC,39,,True,included,,,,,https://llcformation.cc/services/northwest?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+rocket-lawyer,Rocket Lawyer,2026-11-30,Standard membership,149,per year,True,extra,125,,,,https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+startfleet,StartFleet,2026-12-04,Freelancer,349,one-time,True,included,329,True,True,True,https://llcformation.cc/services/startfleet?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+stripe-atlas,Stripe Atlas,2026-11-30,Atlas,500,one-time,False,included,100,True,,True,https://llcformation.cc/services/stripe-atlas?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+swyft-filings,Swyft Filings,2026-11-30,Basic,0,one-time,True,extra,596,,,True,https://llcformation.cc/services/swyft-filings?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+tailor-brands,Tailor Brands,2026-11-30,Basic (Lite),0,one-time,True,extra,199,True,,True,https://llcformation.cc/services/tailor-brands?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+zenbusiness,ZenBusiness,2026-11-30,Starter,0,one-time,True,extra,199,,,,https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
+zenind,Zenind,2026-12-02,Basic,0,one-time,True,extra,99,True,,True,https://llcformation.cc/services/zenind?utm_source=github&utm_medium=dataset&utm_campaign=services-2027
