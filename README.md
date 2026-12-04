@@ -121,3 +121,8 @@ LLCformation.cc compares published fees and prices. It is not a law firm, an acc
 - [DIY vs LLC formation service: real Year-1 & 5-year cost comparison](https://llcformation.cc/diy-vs-llc-formation-service)
 - [2026-2027 US LLC fee & compliance tracker](https://llcformation.cc/llc-fee-changes-2027)
 - [EIN number cost ($0 IRS vs service add-ons)](https://llcformation.cc/ein-number-cost)
+
+## 2027 Service Review & Summary CSV
+
+- `service-5yr-summary.csv`: all 20 formation services with verified Year-1, annual renewal, and 5-year Wyoming LLC and Delaware C-corp totals for non-US founders, plus direct links to each provider's [2027 fee breakdown](https://llcformation.cc/services) and [2027 legit & renewal review](https://llcformation.cc/services/doola/review).
+- **Public REST API & OpenAPI 3.1 spec:** `https://llcformation.cc/api/v1/openapi.json` (`GET /api/v1/states`, `GET /api/v1/states/{state}`)
