@@ -98,6 +98,16 @@ The same services, priced for a Wyoming LLC, in the reader's language:
 
 Prices change, and sales come and go (a sale price is not what is compared: the list price is). Each service is read again at least weekly while its price decides a list, and this repository follows.
 
+
+## 2027 buyer guides and verified pricing checks
+
+- [Best LLC formation service for US residents (all 50 states)](https://llcformation.cc/best-llc-service)
+- [Best LLC formation service for non-US residents](https://llcformation.cc/non-us-founders/best-llc-service)
+- [Cheapest LLC formation service over 5 years](https://llcformation.cc/cheapest-llc-formation-service)
+- [Verified US LLC formation deals and pricing](https://llcformation.cc/llc-formation-deals)
+- [LLC formation promo codes checked](https://llcformation.cc/promo-codes)
+- [Starting a US LLC in 2027](https://llcformation.cc/start-an-llc-in-2027)
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.cc)".
