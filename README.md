@@ -4,6 +4,8 @@ What 15 US company formation services charge, read on each service's own pages: 
 
 Maintained by [LLCformation.cc](https://llcformation.cc/services?utm_source=github&utm_medium=dataset), which adds these up with each state's own fees for founders who live outside the US. The states' fees are a dataset of their own: [us-state-llc-fees](https://github.com/founden-bot/us-state-llc-fees).
 
+Looking for the 5-year non-resident service comparison? See [Best LLC formation service for non-US residents](https://llcformation.cc/non-us-founders/best-llc-service?utm_source=github&utm_medium=dataset&utm_campaign=best-non-us), [doola vs Tailor Brands](https://llcformation.cc/formation-services/doola-vs-tailor-brands?utm_source=github&utm_medium=dataset), and [US business accounts for non-resident owners](https://llcformation.cc/non-us-founders/business-bank-account?utm_source=github&utm_medium=dataset).
+
 ## Files
 
 - `formation-services.csv`: one row per service.
