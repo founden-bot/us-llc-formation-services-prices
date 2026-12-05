@@ -10,7 +10,7 @@ Looking for the 5-year non-resident service comparison? See [Best LLC formation 
 
 ## 2027 Benchmark Report & Interactive Calculators (CC BY 4.0)
 
-- **4-Page 2027 PDF Report:** [Download 2027 US LLC Statutory Fees & 21 Formation Services Benchmark Report](https://github.com/founden-bot/us-state-llc-fees/blob/main/LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf) | **CERN Zenodo Archive:** [DOI 10.5281/zenodo.24844656](https://doi.org/10.5281/zenodo.24844656)
+- **4-Page 2027 PDF Report:** [Download 2027 US LLC Statutory Fees & 21 Formation Services Benchmark Report](https://github.com/founden-bot/us-state-llc-fees/blob/main/LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf) | **Permanent Archives:** [CERN Zenodo DOI 10.5281/zenodo.24844656](https://doi.org/10.5281/zenodo.24844656) | [Internet Archive Mirror](https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report)
 - **Live 2027 Comparison Guides:** [Best LLC Formation Services (2027)](https://llcformation.cc/best-llc-service?utm_source=github&utm_medium=dataset&utm_campaign=services-2027) | [5-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator?utm_source=github&utm_medium=dataset&utm_campaign=services-2027) | [Starting an LLC in 2027 (Dec vs Jan Delayed Effective Date)](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=dataset&utm_campaign=services-2027) | [Stripe Atlas Alternatives](https://llcformation.cc/services/stripe-atlas/alternatives?utm_source=github&utm_medium=dataset&utm_campaign=services-2027) | [StartFleet Review & 5-Yr Total](https://llcformation.cc/services/startfleet?utm_source=github&utm_medium=dataset&utm_campaign=services-2027)
 
 ## Files
