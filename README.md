@@ -191,3 +191,8 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **Northwest Registered Agent 5-Year Privacy & Cost Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/northwest-registered-agent-audit-2027.html
 - **Wyoming ($400/5yr) vs Delaware ($2,110/5yr at $400/yr Tax) Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/wyoming-vs-delaware-2027.html
 - **Non-US Bank Account & USPS Form 1583 Selector (Hugging Face Space):** https://huggingface.co/spaces/llcformation/non-us-business-bank-account-selector-2027
+
+## Live Interactive Hugging Face Spaces
+- **2027 Head-to-Head US LLC Service Comparator (Tailor Brands vs Bizee vs doola vs Firstbase vs Northwest):** https://huggingface.co/spaces/llcformation/tailor-brands-vs-bizee-vs-doola-2027
+- **2027 Non-US Business Bank Account & USPS Form 1583 Selector:** https://huggingface.co/spaces/llcformation/non-us-business-bank-account-selector-2027
+- **December 2026 vs January 1, 2027 US LLC Timing & Form 5472 Checker:** https://huggingface.co/spaces/llcformation/december-2026-vs-january-2027-llc-timer
