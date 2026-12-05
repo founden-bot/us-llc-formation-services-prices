@@ -171,3 +171,14 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **Best US LLC Structure for SaaS & Startups:** https://llcformation.cc/llc-for/saas-and-startups
 - **Best US LLC Structure for E-Commerce & Shopify:** https://llcformation.cc/llc-for/ecommerce-and-shopify
 - **Best US LLC Structure for Amazon FBA:** https://llcformation.cc/llc-for/amazon-fba
+
+## Permanent Open-Access Archives & Interactive Calculators (CC BY 4.0)
+
+- **CERN Zenodo v2027.2 PDF & CSV Release (DOI):** https://doi.org/10.5281/zenodo.24851629
+- **Harvard Dataverse Research Deposit (DOI):** https://doi.org/10.7910/DVN/Q4HDG8
+- **Elsevier Mendeley Data (DOI):** https://doi.org/10.17632/bbvkjy3zdx.1
+- **Elsevier SSRN Working Paper:** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
+- **Internet Archive PDF Mirror:** https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report
+- **16-Language State Fee Explorer (GitHub Pages):** https://founden-bot.github.io/us-state-llc-fees/
+- **Japanese Hugging Face Space:** https://huggingface.co/spaces/llcformation/us-llc-cost-calculator-jp-2027
+- **Spanish Hugging Face Space:** https://huggingface.co/spaces/llcformation/calculadora-llc-usa-2027-es
