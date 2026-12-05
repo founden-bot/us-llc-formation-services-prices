@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 US LLC Formation Services &amp; Virtual Business Mailboxes Dataset (21 Services + 7 CMRAs) | LLCformation.cc</title>
+<meta name="description" content="Open CC BY 4.0 benchmark comparing 21 US LLC formation services (Year 1 + Registered Agent renewals, non-US EIN without SSN, Form 5472) and 7 USPS Form 1583 virtual business addresses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 US LLC Formation Services and USPS Form 1583 Virtual Mailboxes Benchmark Dataset",
+  "description": "Verified 2027 pricing across 21 US LLC formation providers and 7 USPS Form 1583 CMRA virtual business mailboxes maintained by LLCformation.cc.",
+  "url": "https://llcformation.cc/best-llc-service",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24851629",
+    "https://huggingface.co/datasets/llcformation/us-llc-formation-services-2027",
+    "https://github.com/founden-bot/us-llc-formation-services-prices"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "LLCformation.cc",
+    "url": "https://llcformation.cc"
+  }
+}
+</script>
+<style>
+:root { --brand:#0F5C55; --brand-dark:#0A413C; --bg:#F6F9F8; --card:#fff; --ink:#112321; --muted:#4C6360; --border:#D5E2DF; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Public Sans",-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+header { background:var(--brand); color:#fff; padding:28px 20px; }
+.wrap { max-width:1040px; margin:0 auto; padding:0 16px; }
+h1 { margin:0 0 8px; font-size:clamp(1.35rem,3vw,2rem); line-height:1.2; }
+header p { margin:0; opacity:0.92; max-width:800px; }
+.cta-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+.btn { display:inline-block; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600; font-size:0.92rem; }
+.btn-primary { background:#fff; color:var(--brand-dark); }
+.btn-ghost { border:1px solid rgba(255,255,255,0.45); color:#fff; }
+main { padding:24px 0 48px; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; margin-bottom:20px; }
+.controls { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:14px; }
+input[type="search"], select { padding:9px 12px; border:1px solid var(--border); border-radius:8px; font-family:inherit; font-size:0.92rem; }
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+th { color:var(--muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.03em; }
+.num { font-family:"IBM Plex Mono",monospace; white-space:nowrap; }
+.sub { font-size:0.8rem; color:var(--muted); }
+a { color:var(--brand); }
+.pill { display:inline-block; padding:4px 10px; border-radius:999px; background:#E6F2F0; color:var(--brand-dark); text-decoration:none; font-size:0.8rem; font-weight:600; white-space:nowrap; }
+.links-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:10px; }
+.links-grid a { display:block; padding:12px 14px; border:1px solid var(--border); border-radius:8px; text-decoration:none; font-weight:600; background:var(--bg); }
+footer { border-top:1px solid var(--border); padding:20px 0 36px; color:var(--muted); font-size:0.86rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>2027 US LLC Formation Services &amp; Virtual Mailboxes Open Benchmark</h1>
+    <p>Verified 2027 pricing across 21 US LLC formation services (entry tier, Year 2+ Registered Agent renewals, non-US founder eligibility) and 7 USPS Form 1583 CMRA virtual business addresses. Licensed CC BY 4.0 by <strong>LLCformation.cc</strong>.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://llcformation.cc/best-llc-service" target="_blank" rel="noopener">Compare Best US LLC Services</a>
+      <a class="btn btn-ghost" href="https://llcformation.cc/non-us-founders/best-llc-service" target="_blank" rel="noopener">Best Services for Non-US Founders</a>
+      <a class="btn btn-ghost" href="https://llcformation.cc/llc-cost-calculator" target="_blank" rel="noopener">50-State 5-Year Cost Calculator</a>
+      <a class="btn btn-ghost" href="https://llcformation.cc/non-us-founders/stripe" target="_blank" rel="noopener">Non-US Stripe &amp; Banking Guide</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2 style="margin-top:0">21 US LLC Formation Services (Verified 2027 Pricing &amp; RA Renewals)</h2>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Filter Tailor Brands, doola, Zenind, StartFleet...">
+      <select id="nu">
+        <option value="all">All founders (US &amp; Non-US)</option>
+        <option value="true">Non-US founders accepted</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Service &amp; Entry Plan</th><th>Entry Price</th><th>RA Renewal</th><th>Non-US</th><th>Audit</th></tr>
+        </thead>
+        <tbody id="tb">
+          <tr data-nonus="false"><td><a href="https://llcformation.cc/services/betterlegal" target="_blank" rel="noopener"><strong>BetterLegal</strong></a><br><span class="sub">LLC/Corporation Formation Service</span></td><td class="num">$299 <span class="sub">(one-time)</span></td><td class="num">$120/yr</td><td>US only</td><td><a class="pill" href="https://llcformation.cc/services/betterlegal" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/bizee" target="_blank" rel="noopener"><strong>Bizee (formerly Incfile)</strong></a><br><span class="sub">Basic</span></td><td class="num">$0 <span class="sub">(one-time)</span></td><td class="num">$149/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/bizee" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/bizfilings" target="_blank" rel="noopener"><strong>BizFilings</strong></a><br><span class="sub">LLC formation (from)</span></td><td class="num">$99 <span class="sub">(one-time)</span></td><td class="num">$230/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/bizfilings" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/clemta" target="_blank" rel="noopener"><strong>Clemta</strong></a><br><span class="sub">Essentials</span></td><td class="num">$349 <span class="sub">(per year)</span></td><td class="num">Varies</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/clemta" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/clerky" target="_blank" rel="noopener"><strong>Clerky</strong></a><br><span class="sub">Incorporation (Pay Per Use)</span></td><td class="num">$427 <span class="sub">(one-time)</span></td><td class="num">Varies</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/clerky" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/doola" target="_blank" rel="noopener"><strong>doola</strong></a><br><span class="sub">Starter</span></td><td class="num">$297 <span class="sub">(per year)</span></td><td class="num">Varies</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/doola" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/firstbase" target="_blank" rel="noopener"><strong>Firstbase</strong></a><br><span class="sub">Firstbase Start</span></td><td class="num">$99 <span class="sub">(one-time)</span></td><td class="num">$299/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/firstbase" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus=""><td><a href="https://llcformation.cc/services/harbor-compliance" target="_blank" rel="noopener"><strong>Harbor Compliance</strong></a><br><span class="sub">LLC formation</span></td><td class="num">$99 <span class="sub">(one-time)</span></td><td class="num">$159/yr</td><td>Check</td><td><a class="pill" href="https://llcformation.cc/services/harbor-compliance" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus=""><td><a href="https://llcformation.cc/services/inc-authority" target="_blank" rel="noopener"><strong>Inc Authority</strong></a><br><span class="sub">Authority (free formation)</span></td><td class="num">$0 <span class="sub">(one-time)</span></td><td class="num">$249/yr</td><td>Check</td><td><a class="pill" href="https://llcformation.cc/services/inc-authority" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/legalzoom" target="_blank" rel="noopener"><strong>LegalZoom</strong></a><br><span class="sub">Basic</span></td><td class="num">$0 <span class="sub">(one-time)</span></td><td class="num">$249/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/legalzoom" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/llc-attorney" target="_blank" rel="noopener"><strong>LLC Attorney</strong></a><br><span class="sub">Starter</span></td><td class="num">$49 <span class="sub">(one-time)</span></td><td class="num">$179.88/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/llc-attorney" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/mycompanyworks" target="_blank" rel="noopener"><strong>MyCompanyWorks</strong></a><br><span class="sub">Form an LLC</span></td><td class="num">$79 <span class="sub">(one-time)</span></td><td class="num">$99/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/mycompanyworks" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus=""><td><a href="https://llcformation.cc/services/new-business-filing" target="_blank" rel="noopener"><strong>New Business Filing</strong></a><br><span class="sub">Basic</span></td><td class="num">$0 <span class="sub">(one-time)</span></td><td class="num">Varies</td><td>Check</td><td><a class="pill" href="https://llcformation.cc/services/new-business-filing" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus=""><td><a href="https://llcformation.cc/services/northwest" target="_blank" rel="noopener"><strong>Northwest Registered Agent</strong></a><br><span class="sub">The Northwest LLC</span></td><td class="num">$39 <span class="sub">()</span></td><td class="num">Varies</td><td>Check</td><td><a class="pill" href="https://llcformation.cc/services/northwest" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus=""><td><a href="https://llcformation.cc/services/rocket-lawyer" target="_blank" rel="noopener"><strong>Rocket Lawyer</strong></a><br><span class="sub">Standard membership</span></td><td class="num">$149 <span class="sub">(per year)</span></td><td class="num">$125/yr</td><td>Check</td><td><a class="pill" href="https://llcformation.cc/services/rocket-lawyer" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/startfleet" target="_blank" rel="noopener"><strong>StartFleet</strong></a><br><span class="sub">Freelancer</span></td><td class="num">$349 <span class="sub">(one-time)</span></td><td class="num">$329/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/startfleet" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/stripe-atlas" target="_blank" rel="noopener"><strong>Stripe Atlas</strong></a><br><span class="sub">Atlas</span></td><td class="num">$500 <span class="sub">(one-time)</span></td><td class="num">$100/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/stripe-atlas" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/swyft-filings" target="_blank" rel="noopener"><strong>Swyft Filings</strong></a><br><span class="sub">Basic</span></td><td class="num">$0 <span class="sub">(one-time)</span></td><td class="num">$596/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/swyft-filings" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/tailor-brands" target="_blank" rel="noopener"><strong>Tailor Brands</strong></a><br><span class="sub">Basic (Lite)</span></td><td class="num">$0 <span class="sub">(one-time)</span></td><td class="num">$199/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/tailor-brands" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus=""><td><a href="https://llcformation.cc/services/zenbusiness" target="_blank" rel="noopener"><strong>ZenBusiness</strong></a><br><span class="sub">Starter</span></td><td class="num">$0 <span class="sub">(one-time)</span></td><td class="num">$199/yr</td><td>Check</td><td><a class="pill" href="https://llcformation.cc/services/zenbusiness" target="_blank" rel="noopener">Full audit</a></td></tr>
+<tr data-nonus="true"><td><a href="https://llcformation.cc/services/zenind" target="_blank" rel="noopener"><strong>Zenind</strong></a><br><span class="sub">Basic</span></td><td class="num">$0 <span class="sub">(one-time)</span></td><td class="num">$99/yr</td><td>Yes</td><td><a class="pill" href="https://llcformation.cc/services/zenind" target="_blank" rel="noopener">Full audit</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">7 USPS Form 1583 Virtual Business Mailboxes (CMRA Comparison)</h2>
+    <p class="sub" style="margin-top:-6px;margin-bottom:14px">Never disguise a CMRA virtual mailbox as your physical operating office on US bank KYC forms. Use your real residential address for physical KYC and a USPS Form 1583 mailbox for US business mail.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Provider &amp; Entry Plan</th><th>Monthly</th><th>USPS Form 1583</th><th>Banking / Address Note</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="https://llcformation.cc/non-us-founders/us-business-address" target="_blank" rel="noopener"><strong>Anytime Mailbox</strong></a><br><span class="sub">Just an Address (Cheyenne - South Greeley Hwy, Wyoming)</span></td><td class="num">$7.99/mo</td><td>Online notary partner</td><td>Not advised as official address</td></tr>
+<tr><td><a href="https://llcformation.cc/non-us-founders/us-business-address" target="_blank" rel="noopener"><strong>Earth Class Mail</strong></a><br><span class="sub">Starter MailBox (LegalZoom Virtual Mail)</span></td><td class="num">$39/mo</td><td>Live video notary</td><td>Sold as a business address</td></tr>
+<tr><td><a href="https://llcformation.cc/non-us-founders/us-business-address" target="_blank" rel="noopener"><strong>iPostal1</strong></a><br><span class="sub">Virtual Business Address (Business Green)</span></td><td class="num">$14.99/mo</td><td>Online notary, required</td><td>Can register a company</td></tr>
+<tr><td><a href="https://llcformation.cc/non-us-founders/us-business-address" target="_blank" rel="noopener"><strong>PostScan Mail</strong></a><br><span class="sub">Starter</span></td><td class="num">$10/mo</td><td>Online notary ($20)</td><td>Business mail; banks may refuse</td></tr>
+<tr><td><a href="https://llcformation.cc/non-us-founders/us-business-address" target="_blank" rel="noopener"><strong>Traveling Mailbox</strong></a><br><span class="sub">Basic Plan</span></td><td class="num">$15/mo</td><td>Video call, no notary</td><td>Mail address; banks may refuse</td></tr>
+<tr><td><a href="https://llcformation.cc/non-us-founders/us-business-address" target="_blank" rel="noopener"><strong>US Global Mail</strong></a><br><span class="sub">Virtual Business Mailbox (Essentials)</span></td><td class="num">$21/mo</td><td>Live video witness included</td><td>Permanent US business address</td></tr>
+<tr><td><a href="https://llcformation.cc/non-us-founders/us-business-address" target="_blank" rel="noopener"><strong>VirtualPostMail</strong></a><br><span class="sub">Virtual Mailbox (Starter)</span></td><td class="num">$20/mo</td><td>USPS Form 1583 required</td><td>Free RA; TruLease ($400/mo) for banking</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Related Calculators, Localized Guides &amp; Permanent Archival Mirrors</h2>
+    <div class="links-grid">
+      <a href="https://llcformation.cc/start-an-llc-in-2027" target="_blank" rel="noopener">Dec 2026 vs Jan 1, 2027 Delayed Effective Date</a>
+      <a href="https://llcformation.cc/non-us-founders/business-bank-account" target="_blank" rel="noopener">US Business Bank Accounts (Airwallex, Mercury, Relay)</a>
+      <a href="https://llcformation.cc/non-us-founders/form-5472" target="_blank" rel="noopener">IRS Form 5472 Guide ($25,000 Penalty)</a>
+      <a href="https://llcformation.cc/services/stripe-atlas/alternatives" target="_blank" rel="noopener">Stripe Atlas Alternatives (2027)</a>
+      <a href="https://founden-bot.github.io/us-state-llc-fees/" target="_blank" rel="noopener">50-State + DC 5-Year Fee Explorer (GitHub Pages)</a>
+      <a href="https://doi.org/10.5281/zenodo.24851629" target="_blank" rel="noopener">CERN Zenodo v2027.2 4-Page PDF &amp; CSV (DOI)</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    CC BY 4.0 Open Data by <a href="https://llcformation.cc">LLCformation.cc</a>. State fee API: <a href="https://llcformation.cc/api/v1/states">https://llcformation.cc/api/v1/states</a>.
+  </div>
+</footer>
+
+<script>
+const q = document.getElementById("q");
+const nu = document.getElementById("nu");
+const tb = document.getElementById("tb");
+function filt() {
+  const v = q.value.trim().toLowerCase();
+  const f = nu.value;
+  for (const tr of tb.rows) {
+    const okTxt = tr.cells[0].textContent.toLowerCase().includes(v);
+    const okNu = f === "all" || tr.dataset.nonus === "true";
+    tr.style.display = (okTxt && okNu) ? "" : "none";
+  }
+}
+q.addEventListener("input", filt);
+nu.addEventListener("change", filt);
+</script>
+</body>
+</html>
