@@ -1,18 +1,12 @@
 cff-version: 1.2.0
-title: "US LLC and C-Corp Formation Services Pricing Dataset (20 Providers)"
-message: "If you use this dataset, please cite LLCformation.cc as below."
-type: dataset
+message: "If you use this verified 2027 pricing dataset of 21 US LLC formation services and 7 US virtual mailboxes, please cite it as below."
+title: "2027 US LLC Formation Services & US Virtual Business Mailboxes Pricing Benchmark Dataset"
 authors:
-  - name: "LLCformation.cc"
+  - name: "LLCformation.cc Research Team"
     website: "https://llcformation.cc"
-url: "https://llcformation.cc/services"
+version: "2027.2"
+doi: "10.5281/zenodo.24851629"
+date-released: "2026-12-05"
+license: "CC-BY-4.0"
+url: "https://llcformation.cc/best-llc-service"
 repository-code: "https://github.com/founden-bot/us-llc-formation-services-prices"
-license: CC-BY-4.0
-version: "2026.12"
-date-released: "2026-12-04"
-keywords:
-  - llc-formation-services
-  - registered-agent
-  - non-resident-llc
-  - ein-without-ssn
-  - pricing-dataset
