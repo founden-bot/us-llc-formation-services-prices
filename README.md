@@ -190,3 +190,4 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **doola vs Firstbase Non-US Founder Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/doola-vs-firstbase-2027.html
 - **Northwest Registered Agent 5-Year Privacy & Cost Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/northwest-registered-agent-audit-2027.html
 - **Wyoming ($400/5yr) vs Delaware ($2,110/5yr at $400/yr Tax) Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/wyoming-vs-delaware-2027.html
+- **Non-US Bank Account & USPS Form 1583 Selector (Hugging Face Space):** https://huggingface.co/spaces/llcformation/non-us-business-bank-account-selector-2027
