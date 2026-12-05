@@ -182,3 +182,11 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **16-Language State Fee Explorer (GitHub Pages):** https://founden-bot.github.io/us-state-llc-fees/
 - **Japanese Hugging Face Space:** https://huggingface.co/spaces/llcformation/us-llc-cost-calculator-jp-2027
 - **Spanish Hugging Face Space:** https://huggingface.co/spaces/llcformation/calculadora-llc-usa-2027-es
+
+## Dedicated 2027 Deep-Dive Open-Data Audits (GitHub Pages, CC BY 4.0)
+
+- **US Business Bank Accounts & Form 1583 Addresses for Non-US Founders:** https://founden-bot.github.io/us-llc-formation-services-prices/non-us-business-bank-account-2027.html
+- **Tailor Brands vs Bizee 5-Year Renewal Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/tailor-brands-vs-bizee-2027.html
+- **doola vs Firstbase Non-US Founder Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/doola-vs-firstbase-2027.html
+- **Northwest Registered Agent 5-Year Privacy & Cost Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/northwest-registered-agent-audit-2027.html
+- **Wyoming ($400/5yr) vs Delaware ($2,110/5yr at $400/yr Tax) Audit:** https://founden-bot.github.io/us-llc-formation-services-prices/wyoming-vs-delaware-2027.html
