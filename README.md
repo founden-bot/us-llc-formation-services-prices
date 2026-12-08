@@ -202,3 +202,9 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **2026-2027 Year-End LLC Filing Deadlines & January 1 Delayed Effective Date Cutoffs:** https://llcformation.cc/llc-year-end-deadlines-2026-2027
 - **Forming a US LLC in December 2026 vs. January 2027 (Non-US Form 5472 Stub-Year Math):** https://llcformation.cc/non-us-founders/llc-december-or-january
 - **Firstbase LLC 2027 Year-1 ($558) & 5-Year Cost Audit vs. Alternatives:** https://llcformation.cc/services/firstbase
+
+## 2027 Hidden-Fee & Year-2 Renewal Audit (PDF)
+
+- **Direct PDF:** [LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf)
+- **HTML Audit:** [2027 Service Renewal Audit](https://founden-bot.github.io/us-llc-formation-services-prices/service-renewal-audit-2027.html)
+- **Key Live Tools:** [Cheapest LLC Without Upsell Traps](https://llcformation.cc/formation-services/cheapest-llc-formation-without-upsell-traps) | [CorpNet Cost Breakdown](https://llcformation.cc/services/corpnet) | [2027 S-Corp Tax Calculator](https://llcformation.cc/s-corp-tax-calculator) | [35 Industry LLC Guides](https://llcformation.cc/llc-for)
