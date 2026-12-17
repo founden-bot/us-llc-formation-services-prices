@@ -1,5 +1,12 @@
 # US LLC formation services: prices for founders outside the US
 
+## January 1, 2027 Peak & Form 5472 Verified Update (17 Dec 2026)
+
+- **December vs. January 1, 2027 Delayed Effective Date:** File in December 2026 with a January 1, 2027 effective date to skip a 2026 stub tax year, Delaware's $400 annual LLC tax, and a 2026 Form 5472 filing (California requires filing on or after Jan 1 to skip its $800 tax). [Full 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **2027 Form 5472 Specialists (Foreign-Owned Single-Member US LLCs, Due April 15):** **5472Direct** from $149 (10% off code `LLCFORMATION10`), **US LLC Filings** from $299, **Form5472.online** from $399 (CPA signed). [Compare Form 5472 Filers](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **Cheapest 5-Year Wyoming LLC Formation Services (2027):** DIY $845, Zenind $904.20, IncParadise $934, MyCompanyWorks $974, Bizee $996. [Live 50-State Calculator](https://llcformation.cc/cheapest-llc-formation-service?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851629.svg)](https://doi.org/10.5281/zenodo.24851629)
 
 What 21 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-12-04.
