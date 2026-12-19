@@ -225,3 +225,15 @@ Filing a US LLC in mid-December without a **January 1, 2027 delayed effective da
 ```html
 <iframe src="https://llcformation.cc/embed/llc-cost-deadline-widget" width="100%" height="560" style="border:0;border-radius:12px;" loading="lazy" title="2027 50-State US LLC Cost & Deadline Calculator"></iframe>
 ```
+
+## January 1, 2027 Filing Kit & 1-Line Partner Embed Widget (CC BY 4.0)
+
+- **Live Interactive Embed Playground:** https://founden-bot.github.io/us-llc-fees-2027/jan-1-2027-embed-kit.html
+- **Free Partner Embed Hub:** https://llcformation.cc/embed-widget?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027
+- **Download January 1, 2027 US LLC Filing Kit (PDF):** https://founden-bot.github.io/us-llc-fees-2027/LLCformation-Jan-1-2027-US-LLC-Filing-Kit.pdf
+
+Embed our live, auto-resizing 2027 50-state LLC Cost & Jan 1 Delayed Effective Date Calculator on any CPA blog, accelerator wiki, or newsletter companion page (zero API key):
+
+```html
+<script src="https://llcformation.cc/embed/widget.js" data-mode="deadline" data-state="wyoming" data-partner="your-site" async></script>
+```
