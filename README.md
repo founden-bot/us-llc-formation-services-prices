@@ -3,6 +3,7 @@
 ## January 1, 2027 Peak & Form 5472 Verified Update (22 Dec 2026)
 
 - **December vs. January 1, 2027 Delayed Effective Date:** File in December 2026 with a January 1, 2027 effective date to skip a 2026 stub tax year, Delaware's $400 annual LLC tax, and a 2026 Form 5472 filing (California requires filing on or after Jan 1 to skip its $800 tax). [Full 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **Free Form 5472 tool (no account, answers stay in your browser):** fill in the IRS's own PDF from a few questions in [English](https://llcformation.cc/form-5472-generator?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool), [Spanish](https://llcformation.cc/es/formulario-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool) or [Portuguese](https://llcformation.cc/pt/formulario-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool). For tax year 2026 it fills in Form 5472 now; the Form 1120 page is added once the IRS publishes it in January 2027.
 - **2027 Form 5472 Specialists (Foreign-Owned Single-Member US LLCs, Due April 15):** **5472Direct** from $149 (10% off code `LLCFORMATION10`), **US LLC Filings** from $299, **Form5472.online** from $399 (CPA signed). [Compare Form 5472 Filers](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
 - **Cheapest 5-Year Wyoming LLC Formation Services (2027):** DIY $845, Zenind $904.20, IncParadise $934, MyCompanyWorks $974, Bizee $996. [Live 50-State Calculator](https://llcformation.cc/cheapest-llc-formation-service?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
 
@@ -215,7 +216,7 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 
 ## January 1, 2027 Delayed Effective Date & Regional Non-US Founder Corridors (Updated Dec 11, 2026)
 
-Filing a US LLC in mid-December without a **January 1, 2027 delayed effective date** can trigger a full 2026 stub-year franchise tax ($300-$800 in states like Delaware and California) plus an extra IRS Form 5472 filing cycle ($25,000 penalty for late/missed filing) for foreign-owned single-member LLCs.
+Filing a US LLC in mid-December without a **January 1, 2027 delayed effective date** can trigger a full 2026 stub-year franchise tax (Delaware's LLC tax is $400) plus an extra IRS Form 5472 filing cycle ($25,000 penalty for late/missed filing) for foreign-owned single-member LLCs.
 
 - **December vs January 1, 2027 Timing & 50-State Delayed Effective Date Table:** [https://llcformation.cc/start-an-llc-in-2027](https://llcformation.cc/start-an-llc-in-2027)
 - **Regional Jan 1, 2027 Launch Stacks:** [All Corridors](https://llcformation.cc/jan-1-2027-llc-stack) | [EU Founders](https://llcformation.cc/jan-1-2027-llc-stack/eu-founders) | [UK Founders](https://llcformation.cc/jan-1-2027-llc-stack/uk-founders) | [LatAm Founders](https://llcformation.cc/jan-1-2027-llc-stack/latam-founders) | [Canada Founders](https://llcformation.cc/jan-1-2027-llc-stack/canada-founders) | [Australia Founders](https://llcformation.cc/jan-1-2027-llc-stack/australia-founders)
