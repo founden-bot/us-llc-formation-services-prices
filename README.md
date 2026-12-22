@@ -9,7 +9,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851629.svg)](https://doi.org/10.5281/zenodo.24851629)
 
-What 36 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-12-21.
+What 35 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-12-21.
 
 Maintained by [LLCformation.cc](https://llcformation.cc/services?utm_source=github&utm_medium=dataset), which adds these up with each state's own fees for founders who live outside the US. The states' fees are a dataset of their own: [us-state-llc-fees](https://github.com/founden-bot/us-state-llc-fees).
 
@@ -22,7 +22,7 @@ Looking for the 5-year non-resident service comparison? See [Best LLC formation 
 
 ## Files
 
-- `formation-services.csv`: one row per verified service (36 services as of 2026-12-21, including Prime Registered Agent $45/yr CA, Neubase, Globalfy, IncParadise, CorpNet, and Namecheap).
+- `formation-services.csv`: one row per verified service (35 services as of 2026-12-22, including Prime Registered Agent $45/yr CA, Neubase, Globalfy, IncParadise, CorpNet, and Namecheap).
 - `wyoming-delaware-5yr-services.csv`: side-by-side Year-1 and 5-year totals for Wyoming LLC (US & non-US), Delaware LLC, and Delaware C-corp across all 21 services (plus `us-virtual-mailboxes-2027.csv` for US CMRA/virtual business address pricing).
 - `formation-services.json`: the same rows.
 - `stripe-unsupported-countries.csv`: 25 non-sanctioned countries absent from Stripe's Global availability page (read 2 Dec 2026), with US LLC year-one costs and country guide URLs.
@@ -44,7 +44,6 @@ Year one is the state's filing fee and the first year of its report and any tax 
 | [Tailor Brands](https://llcformation.cc/services/tailor-brands?utm_source=github&utm_medium=dataset) | yes | $359 | $259 |
 | [ZenBusiness](https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $359 | $259 |
 | [LegalZoom](https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $409 | $309 |
-| [Harbor Compliance](https://llcformation.cc/services/harbor-compliance?utm_source=github&utm_medium=dataset) | not stated | $418 | $219 |
 | [Rocket Lawyer](https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $434 | $334 |
 | [doola](https://llcformation.cc/services/doola?utm_source=github&utm_medium=dataset) | yes | $457 | $357 |
 | [Firstbase](https://llcformation.cc/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $558 | $359 |
@@ -74,7 +73,6 @@ Stripe's Global availability page lists 51 supported countries as of 2 December 
 | [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $512 | $324 |
 | [ZenBusiness](https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $533 | $424 |
 | [LegalZoom](https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $583 | $474 |
-| [Harbor Compliance](https://llcformation.cc/services/harbor-compliance?utm_source=github&utm_medium=dataset) | not stated | $592 | $384 |
 | [Rocket Lawyer](https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $608 | $499 |
 | [doola](https://llcformation.cc/services/doola?utm_source=github&utm_medium=dataset) | yes | $631 | $522 |
 | [Clerky](https://llcformation.cc/services/clerky?utm_source=github&utm_medium=dataset) | yes | $652 | not stated |
@@ -166,7 +164,7 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 ## Interactive Web Explorers (GitHub Pages, CC BY 4.0)
 
 - **50-State + DC 5-Year LLC Fee Explorer:** https://founden-bot.github.io/us-state-llc-fees/
-- **21 Formation Services & 7 USPS Form 1583 Mailboxes Explorer:** https://founden-bot.github.io/us-llc-formation-services-prices/
+- **20 Formation Services & 7 USPS Form 1583 Mailboxes Explorer:** https://founden-bot.github.io/us-llc-formation-services-prices/
 - **Non-US Founder US LLC & 25 Stripe-Unsupported Countries Directory:** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/
 
 ## Direct 2027 Head-to-Head Service & Use-Case Audits
