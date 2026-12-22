@@ -7,7 +7,6 @@ service,slug,accepts_non_us,ein_without_ssn,wy_llc_us_yr1,wy_llc_us_5yr,wy_llc_n
 "CorpNet",corpnet,true,unknown,408,1244,408,1244,758,2954,582,2078,2026-12-07,https://llcformation.cc/services/corpnet
 "doola",doola,true,true,457,1885,457,1885,807,3595,631,2719,2026-12-05,https://llcformation.cc/services/doola
 "Firstbase",firstbase,true,true,558,1994,558,1994,908,3704,732,2828,2026-11-30,https://llcformation.cc/services/firstbase
-"Harbor Compliance",harbor-compliance,unknown,unknown,358,1234,358,1234,708,2944,532,2068,2026-11-30,https://llcformation.cc/services/harbor-compliance
 "Inc Authority",inc-authority,unknown,unknown,160,1396,160,1396,510,3106,334,2230,2026-11-30,https://llcformation.cc/services/inc-authority
 "LegalZoom",legalzoom,true,true,409,1645,409,1645,759,3355,583,2479,2026-11-30,https://llcformation.cc/services/legalzoom
 "LLC Attorney",llc-attorney,true,true,388.88,1348.4,388.88,1348.4,738.88,3058.4,562.88,2182.4,2026-12-01,https://llcformation.cc/services/llc-attorney
