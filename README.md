@@ -30,7 +30,7 @@ Looking for the 5-year non-resident service comparison? See [Best LLC formation 
 
 ## How a total is added up
 
-Year one is the state's filing fee and the first year of its report and any tax owed whatever the income, the service's cheapest plan by list price, its registered agent for the first year, and the EIN for a founder without a US Social Security number (free from the IRS by phone or fax when the plan does not include it). Each year after is the state's yearly fees, a plan that renews and the agent's renewal. A price the service does not publish leaves the total empty rather than guessed.
+Year one is the state's filing fee and the first year of its report and any tax owed whatever the income, the service's cheapest plan by list price, its registered agent for the first year, and the EIN for a founder without a US Social Security number (free from the IRS by fax or mail when the plan does not include it). Each year after is the state's yearly fees, a plan that renews and the agent's renewal. A price the service does not publish leaves the total empty rather than guessed.
 
 ## A Wyoming LLC, founder without an SSN
 
