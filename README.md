@@ -40,14 +40,14 @@ Year one is the state's filing fee and the first year of its report and any tax 
 |---|---|---|---|
 | [Bizee (formerly Incfile)](https://llcformation.cc/services/bizee?utm_source=github&utm_medium=dataset) | yes | $160 | $209 |
 | [Inc Authority](https://llcformation.cc/services/inc-authority?utm_source=github&utm_medium=dataset) | not stated | $160 | $309 |
-| [Northwest Registered Agent](https://llcformation.cc/services/northwest?utm_source=github&utm_medium=dataset) | not stated | $199 | not stated |
-| [Zenind](https://llcformation.cc/services/zenind?utm_source=github&utm_medium=dataset) | yes | $259 | $159 |
+| [Northwest Registered Agent](https://llcformation.cc/services/northwest?utm_source=github&utm_medium=dataset) | not stated | $199 | $185 |
+| [ZenBusiness](https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $259 | $259 |
 | [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $338 | $159 |
 | [Tailor Brands](https://llcformation.cc/services/tailor-brands?utm_source=github&utm_medium=dataset) | yes | $359 | $259 |
-| [ZenBusiness](https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $359 | $259 |
 | [LegalZoom](https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $409 | $309 |
-| [Rocket Lawyer](https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $434 | $334 |
+| [Zenind](https://llcformation.cc/services/zenind?utm_source=github&utm_medium=dataset) | yes | $417.20 | $159 |
 | [doola](https://llcformation.cc/services/doola?utm_source=github&utm_medium=dataset) | yes | $457 | $357 |
+| [Rocket Lawyer](https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $534 | $434 |
 | [Firstbase](https://llcformation.cc/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $558 | $359 |
 
 ## Abrir una LLC en EE. UU. desde México
@@ -71,13 +71,13 @@ Stripe's Global availability page lists 51 supported countries as of 2 December 
 | Service | Takes founders abroad | Year one | Each year after |
 |---|---|---|---|
 | [Inc Authority](https://llcformation.cc/services/inc-authority?utm_source=github&utm_medium=dataset) | not stated | $334 | $474 |
-| [Zenind](https://llcformation.cc/services/zenind?utm_source=github&utm_medium=dataset) | yes | $433 | $324 |
+| [ZenBusiness](https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $433 | $424 |
 | [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=dataset) | yes | $512 | $324 |
-| [ZenBusiness](https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=dataset) | not stated | $533 | $424 |
 | [LegalZoom](https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=dataset) | yes | $583 | $474 |
-| [Rocket Lawyer](https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $608 | $499 |
+| [Zenind](https://llcformation.cc/services/zenind?utm_source=github&utm_medium=dataset) | yes | $597.95 | $324 |
 | [doola](https://llcformation.cc/services/doola?utm_source=github&utm_medium=dataset) | yes | $631 | $522 |
-| [Clerky](https://llcformation.cc/services/clerky?utm_source=github&utm_medium=dataset) | yes | $652 | not stated |
+| [Clerky](https://llcformation.cc/services/clerky?utm_source=github&utm_medium=dataset) | yes | $652 | Not stated |
+| [Rocket Lawyer](https://llcformation.cc/services/rocket-lawyer?utm_source=github&utm_medium=dataset) | not stated | $708 | $599 |
 | [Stripe Atlas](https://llcformation.cc/services/stripe-atlas?utm_source=github&utm_medium=dataset) | yes | $725 | $325 |
 | [Firstbase](https://llcformation.cc/services/firstbase?utm_source=github&utm_medium=dataset) | yes | $732 | $524 |
 
@@ -216,7 +216,7 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 
 ## 2027 Hidden-Fee & Year-2 Renewal Audit (PDF)
 
-- **Direct PDF:** [LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf)
+- **Direct PDF:** [LLCformation-2027-Non-US-LLC-Formation-Services-5-Year-Audit.pdf](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-Non-US-LLC-Formation-Services-5-Year-Audit.pdf)
 - **HTML Audit:** [2027 Service Renewal Audit](https://founden-bot.github.io/us-llc-formation-services-prices/service-renewal-audit-2027.html)
 - **Key Live Tools:** [Cheapest LLC Without Upsell Traps](https://llcformation.cc/formation-services/cheapest-llc-formation-without-upsell-traps) | [CorpNet Cost Breakdown](https://llcformation.cc/services/corpnet) | [2027 S-Corp Tax Calculator](https://llcformation.cc/s-corp-tax-calculator) | [35 Industry LLC Guides](https://llcformation.cc/llc-for)
 
