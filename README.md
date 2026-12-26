@@ -242,3 +242,14 @@ Embed our live, auto-resizing 2027 50-state LLC Cost & Jan 1 Delayed Effective D
 ```html
 <script src="https://llcformation.cc/embed/widget.js" data-mode="deadline" data-state="wyoming" data-partner="your-site" async></script>
 ```
+
+## 2027 Desk Reference for Cross-Border Accountants, Bookkeepers, Agencies & Founder Newsletters
+
+Advising repeat US or non-US founders in January 2027? Share or embed these primary-source references:
+
+- **Advisor Desk Reference & Embeddable Calculator (HTML):** https://founden-bot.github.io/us-llc-fees-2027/advisor-2027.html
+- **CPA & Bookkeeper 51-State UPL Rules + Printable Client Handoff PDF (EN/ES):** https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **EIN Without SSN/ITIN (Revised Dec 2026 IRS Form SS-4 Line 7d & Fax-TIN):** https://llcformation.cc/non-us-founders/ein-without-ssn?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **IRS Form 5472 + Pro Forma 1120 ($25,000 Penalty Trigger) & Free Browser-Only Filler:** https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **Formation Service 1-Year & 5-Year Comparison:** https://llcformation.cc/services?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **Registered-Agent Renewal Comparison ($45/yr to $596/yr):** https://llcformation.cc/registered-agents?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
