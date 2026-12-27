@@ -1,5 +1,5 @@
 state,code,yourself_first_year_usd,yourself_each_year_after_usd,lowest_service_first_year,lowest_first_year_usd,then_each_year_usd,lowest_first_year_with_ein_service,with_ein_first_year_usd,with_ein_each_year_after_usd,lowest_five_years_with_ein_service,five_years_usd,five_years_first_year_usd,five_years_each_year_after_usd,newspaper_notice_extra
-Alabama,AL,325,89,Inc Authority or Bizee,236,249 or 149,Form5472.online,324,99,Form5472.online,720,324,99,no
+Alabama,AL,325,89,Inc Authority or Bizee,236,249 or 149,BusinessAnywhere,333,147,Form5472.online,731,335,99,no
 Alaska,AK,389,139,Inc Authority or Bizee,300,299 or 199,BusinessAnywhere,397,197,Form5472.online,995,399,149,no
 Arizona,AZ,139,89,Inc Authority or Bizee,50,249 or 149,BusinessAnywhere,147,147,Form5472.online,545,149,99,no
 Arkansas,AR,284,239,Inc Authority or Bizee,195,399 or 299,BusinessAnywhere,292,297,Form5472.online,1290,294,249,no
@@ -10,7 +10,7 @@ Delaware,DE,599,489,GenZone,499,499,GenZone,499,499,GenZone,2495,499,499,no
 District of Columbia,DC,338,239,Inc Authority or Bizee,249,399 or 299,BusinessAnywhere,346,297,Zenind,1497.95,501.95,249,no
 Florida,FL,352.75,227.75,Inc Authority or Bizee,263.75,387.75 or 287.75,BusinessAnywhere,360.75,285.75,Form5472.online,1313.75,362.75,237.75,no
 Georgia,GA,259,149,Inc Authority or Bizee,170,309 or 209,BusinessAnywhere,267,207,Form5472.online,905,269,159,no
-Hawaii,HI,152.5,101.5,Inc Authority or Bizee,63.5,261.5 or 161.5,BusinessAnywhere,160.5,159.5,Form5472.online,607.5,161.5,111.5,no
+Hawaii,HI,152.5,101.5,Inc Authority or Bizee,63.5,261.5 or 161.5,BusinessAnywhere,160.5,159.5,Form5472.online,608.5,162.5,111.5,no
 Idaho,ID,189,89,Inc Authority or Bizee,100,249 or 149,BusinessAnywhere,197,147,Form5472.online,595,199,99,no
 Illinois,IL,314,164,Inc Authority or Bizee,225,324 or 224,BusinessAnywhere,322,222,Form5472.online,1020,324,174,no
 Indiana,IN,199.5,104.5,Inc Authority or Bizee,110.5,264.5 or 164.5,BusinessAnywhere,207.5,162.5,Form5472.online,667.5,209.5,114.5,no
@@ -28,7 +28,7 @@ Missouri,MO,139,89,Inc Authority or Bizee,50,249 or 149,BusinessAnywhere,147,147
 Montana,MT,144,109,Inc Authority or Bizee,55,269 or 169,BusinessAnywhere,152,167,Form5472.online,630,154,119,no
 Nebraska,NE,226.5,101.5,Inc Authority or Bizee,137.5,261.5 or 161.5,BusinessAnywhere,234.5,159.5,Form5472.online,682.5,236.5,111.5,"yes, priced by the newspaper"
 Nevada,NV,664,439,Inc Authority or Bizee,575,599 or 499,BusinessAnywhere,672,497,Form5472.online,2470,674,449,no
-New Hampshire,NH,293,191,Inc Authority or Bizee,204,351 or 251,Form5472.online,301,201,Form5472.online,1105,301,201,no
+New Hampshire,NH,293,191,Inc Authority or Bizee,204,351 or 251,BusinessAnywhere,301,249,Form5472.online,1107,303,201,no
 New Jersey,NJ,264,164,Inc Authority or Bizee,175,324 or 224,BusinessAnywhere,272,222,Form5472.online,970,274,174,no
 New Mexico,NM,139,89,Inc Authority or Bizee,50,249 or 149,BusinessAnywhere,147,147,Form5472.online,545,149,99,no
 New York,NY,343.5,93.5,Inc Authority or Bizee,254.5,253.5 or 153.5,BusinessAnywhere,351.5,151.5,Form5472.online,767.5,353.5,103.5,"yes, priced by the newspaper"
@@ -38,8 +38,8 @@ Ohio,OH,188,89,Inc Authority or Bizee,99,249 or 149,BusinessAnywhere,196,147,For
 Oklahoma,OK,214,114,Inc Authority or Bizee,125,274 or 174,BusinessAnywhere,222,172,Form5472.online,720,224,124,no
 Oregon,OR,289,189,Inc Authority or Bizee,200,349 or 249,BusinessAnywhere,297,247,Form5472.online,1095,299,199,no
 Pennsylvania,PA,221,96,Inc Authority or Bizee,132,256 or 156,BusinessAnywhere,229,154,Form5472.online,655,231,106,no
-Rhode Island,RI,697.5,541.5,Inc Authority or Bizee,608.5,701.5 or 601.5,Form5472.online,701.5,551.5,Form5472.online,2907.5,701.5,551.5,no
-South Carolina,SC,214,89,Inc Authority or Bizee,125,249 or 149,Form5472.online,209,99,Form5472.online,605,209,99,no
+Rhode Island,RI,697.5,541.5,Inc Authority or Bizee,608.5,701.5 or 601.5,BusinessAnywhere,705.5,599.5,Form5472.online,2913.5,707.5,551.5,no
+South Carolina,SC,214,89,Inc Authority or Bizee,125,249 or 149,BusinessAnywhere,222,147,Form5472.online,620,224,99,no
 South Dakota,SD,294,144,Inc Authority or Bizee,205,304 or 204,BusinessAnywhere,302,202,Form5472.online,920,304,154,no
 Tennessee,TN,789,489,Inc Authority or Bizee,700,649 or 549,BusinessAnywhere,797,547,Form5472.online,2795,799,499,no
 Texas,TX,389,89,Inc Authority or Bizee,300,249 or 149,BusinessAnywhere,397,147,Form5472.online,795,399,99,no
@@ -47,6 +47,6 @@ Utah,UT,166,107,Inc Authority or Bizee,77,267 or 167,BusinessAnywhere,174,165,Fo
 Vermont,VT,289,134,Inc Authority or Bizee,200,294 or 194,BusinessAnywhere,297,192,Form5472.online,875,299,144,no
 Virginia,VA,239,139,Inc Authority or Bizee,150,299 or 199,BusinessAnywhere,247,197,Form5472.online,845,249,149,no
 Washington,WA,359,159,Inc Authority or Bizee,270,319 or 219,BusinessAnywhere,367,217,Form5472.online,1045,369,169,no
-West Virginia,WV,216,115,Inc Authority or Bizee,127,275 or 175,BusinessAnywhere,224,173,Form5472.online,725,225,125,no
+West Virginia,WV,216,115,Inc Authority or Bizee,127,275 or 175,BusinessAnywhere,224,173,Form5472.online,726,226,125,no
 Wisconsin,WI,244,114,Inc Authority or Bizee,155,274 or 174,BusinessAnywhere,252,172,Form5472.online,750,254,124,no
 Wyoming,WY,249,149,Inc Authority or Bizee,160,309 or 209,BusinessAnywhere,257,207,Form5472.online,895,259,159,no
