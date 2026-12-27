@@ -4,6 +4,8 @@
 
 - [Cheapest US LLC for a founder without an SSN in 2027, all 50 states](https://github.com/founden-bot/us-llc-formation-services-prices/releases/tag/cheapest-llc-without-ssn-2027)
 - [US LLC from Nigeria or Pakistan without an SSN: services, price with the EIN, bank account](https://github.com/founden-bot/us-llc-formation-services-prices/releases/tag/llc-from-nigeria-pakistan-2027)
+- [Who files Form 5472 for a foreign-owned US LLC: 23 services, their prices and who pays for a mistake](https://github.com/founden-bot/form-5472-filing-services-2027)
+- [What it costs to file late Form 5472 for past years: one missed year and three](https://github.com/founden-bot/form-5472-filing-services-2027/releases/tag/late-form-5472-2027)
 
 ## January 1, 2027 Peak & Form 5472 Verified Update (22 Dec 2026)
 
