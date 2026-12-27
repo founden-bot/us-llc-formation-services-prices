@@ -1,22 +1,35 @@
 slug,name,cheapest_plan,plan_usd,plan_billing,ra_renewal_usd,ra_first_year,non_us,ein_no_ssn,form_5472,wy_llc_yr1,wy_llc_yr2,wy_llc_5yr,de_corp_yr1,de_corp_yr2,de_corp_5yr,page_url,review_url
+1-day-ein,1 Day EIN,LLC formation with EIN,399,one-time,50,included,yes,yes,yes,459,110,899,,,,https://llcformation.cc/services/1-day-ein,https://llcformation.cc/services/1-day-ein/review
 betterlegal,BetterLegal,LLC/Corporation Formation Service,299,one-time,120,extra,no,unknown,unknown,579,180,1299,753,345,2133,https://llcformation.cc/services/betterlegal,https://llcformation.cc/services/betterlegal/review
 bizee,Bizee (formerly Incfile),Basic,0,one-time,149,included,yes,unknown,unknown,160,209,996,,,,https://llcformation.cc/services/bizee,https://llcformation.cc/services/bizee/review
-bizfilings,BizFilings,LLC formation (from),99,one-time,220,extra,yes,no,unknown,479,280,1599,943,445,2723,https://llcformation.cc/services/bizfilings,https://llcformation.cc/services/bizfilings/review
-clemta,Clemta,Essentials,349,per year,0,included,yes,unknown,unknown,509,409,2145,683,574,2979,https://llcformation.cc/services/clemta,https://llcformation.cc/services/clemta/review
-clerky,Clerky,,,one-time,,included,yes,yes,unknown,,,,652,,,https://llcformation.cc/services/clerky,https://llcformation.cc/services/clerky/review
+bizfilings,BizFilings,LLC formation (from),99,one-time,230,extra,yes,no,unknown,489,290,1649,953,455,2773,https://llcformation.cc/services/bizfilings,https://llcformation.cc/services/bizfilings/review
+businessanywhere,BusinessAnywhere,Business registration,0,one-time,147,included,yes,yes,yes,160,207,988,334,372,1822,https://llcformation.cc/services/businessanywhere,https://llcformation.cc/services/businessanywhere/review
+clear-formation,ClearFormation,Business Formation + Registered Agent,298,one-time,149,included,yes,yes,unknown,458,209,1294,632,374,2128,https://llcformation.cc/services/clear-formation,https://llcformation.cc/services/clear-formation/review
+clemta,Clemta,Essentials,349,per year,0,included,yes,unknown,yes,509,409,2145,683,574,2979,https://llcformation.cc/services/clemta,https://llcformation.cc/services/clemta/review
 corpnet,CorpNet,Deluxe,219,one-time,149,extra,yes,unknown,unknown,379,209,1215,553,374,2049,https://llcformation.cc/services/corpnet,https://llcformation.cc/services/corpnet/review
+delaware-business-incorporators,Delaware Business Incorporators,Delaware LLC,70,one-time,100,included,yes,unknown,unknown,,,,404,325,1704,https://llcformation.cc/services/delaware-business-incorporators,https://llcformation.cc/services/delaware-business-incorporators/review
 doola,doola,Starter,297,per year,0,included,yes,yes,yes,457,357,1885,631,522,2719,https://llcformation.cc/services/doola,https://llcformation.cc/services/doola/review
+filenow,Filenow,Starter,49,one-time,119,extra,unknown,unknown,unknown,328,179,1044,502,344,1878,https://llcformation.cc/services/filenow,https://llcformation.cc/services/filenow/review
 firstbase,Firstbase,Firstbase Start,99,one-time,299,extra,yes,yes,yes,558,359,1994,732,524,2828,https://llcformation.cc/services/firstbase,https://llcformation.cc/services/firstbase/review
-inc-authority,Inc Authority,Authority (free formation),0,one-time,249,included,unknown,unknown,unknown,160,309,1396,334,474,2230,https://llcformation.cc/services/inc-authority,https://llcformation.cc/services/inc-authority/review
+form5472-online-llc,Form5472.online,LLC formation,29,one-time,99,included,yes,yes,yes,189,159,825,,,,https://llcformation.cc/services/form5472-online-llc,https://llcformation.cc/services/form5472-online-llc/review
+genzone,GenZone,Basic,499,per year,0,included,yes,yes,yes,499,499,2495,,,,https://llcformation.cc/services/genzone,https://llcformation.cc/services/genzone/review
+globalfy,Globalfy,Starter,588,per year,0,included,yes,yes,yes,748,648,3340,922,813,4174,https://llcformation.cc/services/globalfy,https://llcformation.cc/services/globalfy/review
+inc-authority,Inc Authority,Authority (free formation),0,one-time,249,included,yes,unknown,unknown,160,309,1396,334,474,2230,https://llcformation.cc/services/inc-authority,https://llcformation.cc/services/inc-authority/review
+incorp,InCorp Services,LLC formation,99,one-time,129,,yes,unknown,unknown,388,189,1144,,354,,https://llcformation.cc/services/incorp,https://llcformation.cc/services/incorp/review
+incparadise,IncParadise,LLC formation,89,one-time,89,,yes,unknown,unknown,338,149,934,512,314,1768,https://llcformation.cc/services/incparadise,https://llcformation.cc/services/incparadise/review
 legalzoom,LegalZoom,Basic,0,one-time,249,extra,yes,yes,unknown,409,309,1645,583,474,2479,https://llcformation.cc/services/legalzoom,https://llcformation.cc/services/legalzoom/review
 llc-attorney,LLC Attorney,Starter,49,one-time,179.88,extra,yes,yes,unknown,388.88,239.88,1348.4,562.88,404.88,2182.4,https://llcformation.cc/services/llc-attorney,https://llcformation.cc/services/llc-attorney/review
 mycompanyworks,MyCompanyWorks,Form an LLC,79,one-time,99,extra,yes,yes,unknown,338,159,974,512,324,1808,https://llcformation.cc/services/mycompanyworks,https://llcformation.cc/services/mycompanyworks/review
-new-business-filing,New Business Filing,Basic,0,one-time,,,unknown,unknown,unknown,,,,,,,https://llcformation.cc/services/new-business-filing,https://llcformation.cc/services/new-business-filing/review
-northwest,Northwest Registered Agent,The Northwest LLC,39,,125,included,unknown,unknown,unknown,199,185,939,,,,https://llcformation.cc/services/northwest,https://llcformation.cc/services/northwest/review
+myllc,MyLLC.com,LLC Preparation and Filing,99,one-time,129,extra,unknown,unknown,unknown,388,189,1144,562,354,1978,https://llcformation.cc/services/myllc,https://llcformation.cc/services/myllc/review
+namecheap,Namecheap,Business Starter Kit,0,one-time,199,extra,yes,no,unknown,359,259,1395,,,,https://llcformation.cc/services/namecheap,https://llcformation.cc/services/namecheap/review
+neubase,Neubase,Starter,390,one-time,100,included,yes,yes,yes,450,160,1090,3225,3225,16125,https://llcformation.cc/services/neubase,https://llcformation.cc/services/neubase/review
+nonresident-tax,Nonresident Tax,Formation Essentials,199,per year,0,included,yes,yes,yes,369,259,1405,644,524,2740,https://llcformation.cc/services/nonresident-tax,https://llcformation.cc/services/nonresident-tax/review
+northwest,Northwest Registered Agent,The Northwest LLC,39,one-time,125,included,yes,unknown,unknown,199,185,939,,,,https://llcformation.cc/services/northwest,https://llcformation.cc/services/northwest/review
+registered-agents-inc,Registered Agents Inc,Business Formation,100,one-time,200,included,unknown,unknown,unknown,260,260,1300,434,425,2134,https://llcformation.cc/services/registered-agents-inc,https://llcformation.cc/services/registered-agents-inc/review
 rocket-lawyer,Rocket Lawyer,Plus membership,249,per year,125,extra,unknown,unknown,unknown,534,434,2270,708,599,3104,https://llcformation.cc/services/rocket-lawyer,https://llcformation.cc/services/rocket-lawyer/review
 startfleet,StartFleet,Freelancer,349,one-time,329,included,yes,yes,yes,509,389,2065,683,554,2899,https://llcformation.cc/services/startfleet,https://llcformation.cc/services/startfleet/review
-stripe-atlas,Stripe Atlas,,,one-time,,included,yes,yes,unknown,,,,725,325,2025,https://llcformation.cc/services/stripe-atlas,https://llcformation.cc/services/stripe-atlas/review
+stripe-atlas,Stripe Atlas,Atlas,500,one-time,100,included,yes,yes,unknown,,,,725,325,2025,https://llcformation.cc/services/stripe-atlas,https://llcformation.cc/services/stripe-atlas/review
 swyft-filings,Swyft Filings,Basic,0,one-time,596,extra,yes,unknown,unknown,756,656,3380,930,821,4214,https://llcformation.cc/services/swyft-filings,https://llcformation.cc/services/swyft-filings/review
 tailor-brands,Tailor Brands,Basic (Lite),0,one-time,199,extra,yes,yes,unknown,359,259,1395,,,,https://llcformation.cc/services/tailor-brands,https://llcformation.cc/services/tailor-brands/review
-zenbusiness,ZenBusiness,Starter,0,one-time,199,extra,unknown,unknown,unknown,259,259,1295,433,424,2129,https://llcformation.cc/services/zenbusiness,https://llcformation.cc/services/zenbusiness/review
-zenind,Zenind,Basic,0,one-time,99,extra,yes,yes,unknown,268.2,159,904.2,448.95,324,1744.95,https://llcformation.cc/services/zenind,https://llcformation.cc/services/zenind/review
+zenbusiness,ZenBusiness,Starter,0,one-time,199,extra,yes,unknown,unknown,259,259,1295,433,424,2129,https://llcformation.cc/services/zenbusiness,https://llcformation.cc/services/zenbusiness/review
+zenind,Zenind,Basic,0,one-time,99,extra,yes,yes,yes,268.2,159,904.2,448.95,324,1744.95,https://llcformation.cc/services/zenind,https://llcformation.cc/services/zenind/review
