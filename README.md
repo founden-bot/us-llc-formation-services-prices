@@ -1,5 +1,10 @@
 # US LLC formation services: prices for founders outside the US
 
+## Questions answered with dated figures (December 27, 2026)
+
+- [Cheapest US LLC for a founder without an SSN in 2027, all 50 states](https://github.com/founden-bot/us-llc-formation-services-prices/releases/tag/cheapest-llc-without-ssn-2027)
+- [US LLC from Nigeria or Pakistan without an SSN: services, price with the EIN, bank account](https://github.com/founden-bot/us-llc-formation-services-prices/releases/tag/llc-from-nigeria-pakistan-2027)
+
 ## January 1, 2027 Peak & Form 5472 Verified Update (22 Dec 2026)
 
 - **December vs. January 1, 2027 Delayed Effective Date:** File in December 2026 with a January 1, 2027 effective date to skip a 2026 stub tax year, Delaware's $400 annual LLC tax, and a 2026 Form 5472 filing (California requires filing on or after Jan 1 to skip its $800 tax). [Full 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
