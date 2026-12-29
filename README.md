@@ -18,7 +18,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24844655.svg)](https://doi.org/10.5281/zenodo.24844655)
 
-What 39 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-12-27.
+What 39 US company formation services charge, read on each service's own pages: the cheapest plan, the registered agent, the EIN without a Social Security number, Form 5472, whether the service says it takes founders who live outside the US, and what a Wyoming LLC and a Delaware C-corp come to with each in year one and every year after. Every figure keeps the service's own words (`*_quote`) and the page it was read on (`*_source`). Last read: 2026-12-29.
 
 Maintained by [LLCformation.cc](https://llcformation.cc/services?utm_source=github&utm_medium=dataset), which adds these up with each state's own fees for founders who live outside the US. The states' fees are a dataset of their own: [us-state-llc-fees](https://github.com/founden-bot/us-state-llc-fees).
 
@@ -31,7 +31,7 @@ Looking for the 5-year non-resident service comparison? See [Best LLC formation 
 
 ## Files
 
-- `formation-services.csv`: one row per verified service (39 services as of 2026-12-27).
+- `formation-services.csv`: one row per verified service (39 services as of 2026-12-29).
 - `wyoming-delaware-5yr-services.csv`: side-by-side Year-1 and 5-year totals for Wyoming LLC (US & non-US), Delaware LLC, and Delaware C-corp across the 34 services with a full total (plus `us-virtual-mailboxes-2027.csv` for US CMRA/virtual business address pricing).
 - `formation-services.json`: the same rows.
 - `stripe-unsupported-countries.csv`: 25 non-sanctioned countries absent from Stripe's Global availability page (read 2 Dec 2026), with US LLC year-one costs and country guide URLs.
@@ -43,7 +43,7 @@ Year one is the state's filing fee and the first year of its report and any tax 
 
 ## A Wyoming LLC, founder without an SSN
 
-The lowest over five years is Form5472.online at $895: $259 in year one, then $159 a year, with the EIN application done for you. These are the 27 services whose own pages say they take founders who live outside the US, lowest five-year total first, prices read by December 27, 2026.
+The lowest over five years is Form5472.online at $895: $259 in year one, then $159 a year, with the EIN application done for you. These are the 27 services whose own pages say they take founders who live outside the US, lowest five-year total first, prices read by December 29, 2026.
 
 Wyoming's own filing site has been offline since December 20, 2026, so a Wyoming order waits until it is back: [is it back, and what to do meanwhile](https://llcformation.cc/wyoming-secretary-of-state-down?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn).
 
@@ -54,8 +54,8 @@ Wyoming's own filing site has been offline since December 20, 2026, so a Wyoming
 | [Zenind](https://llcformation.cc/services/zenind?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $268.20 | $159 | $904.20 | filed for you on Standard: $417.20 in year one |
 | [IncParadise](https://llcformation.cc/services/incparadise?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $338 | $149 | $934 | you fax the IRS, free |
 | [Northwest Registered Agent](https://llcformation.cc/services/northwest?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $199 | $185 | $939 | you fax the IRS, free |
-| [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $338 | $159 | $974 | you fax the IRS, free |
 | [Bizee](https://llcformation.cc/services/bizee?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $160 | $209 | $996 | you fax the IRS, free |
+| [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $360 | $179 | $1,076 | you fax the IRS, free |
 | [BusinessAnywhere](https://llcformation.cc/services/businessanywhere?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $257 | $207 | $1,085 | filed for you, $97 counted |
 | [Neubase](https://llcformation.cc/services/neubase?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $450 | $160 | $1,090 | in the price |
 | [InCorp Services](https://llcformation.cc/services/incorp?utm_source=github&utm_medium=readme&utm_campaign=wy-llc-no-ssn) | $388 | $189 | $1,144 | you fax the IRS, free |
@@ -104,8 +104,8 @@ The lowest over five years is Delaware Business Incorporators at $1,704: $404 in
 | [Delaware Business Incorporators](https://llcformation.cc/services/delaware-business-incorporators?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $404 | $325 | $1,704 | you fax the IRS, free |
 | [Zenind](https://llcformation.cc/services/zenind?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $448.95 | $324 | $1,744.95 | filed for you on Standard: $597.95 in year one |
 | [IncParadise](https://llcformation.cc/services/incparadise?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $512 | $314 | $1,768 | you fax the IRS, free |
-| [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $512 | $324 | $1,808 | you fax the IRS, free |
 | [BusinessAnywhere](https://llcformation.cc/services/businessanywhere?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $431 | $372 | $1,919 | filed for you, $97 counted |
+| [MyCompanyWorks](https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $577 | $344 | $1,953 | you fax the IRS, free |
 | [Stripe Atlas](https://llcformation.cc/services/stripe-atlas?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $725 | $325 | $2,025 | in the price |
 | [CorpNet](https://llcformation.cc/services/corpnet?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $553 | $374 | $2,049 | you fax the IRS, free |
 | [ClearFormation](https://llcformation.cc/services/clear-formation?utm_source=github&utm_medium=readme&utm_campaign=de-corp-no-ssn) | $632 | $374 | $2,128 | you fax the IRS, free |
