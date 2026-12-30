@@ -37,6 +37,17 @@ Looking for the 5-year non-resident service comparison? See [Best LLC formation 
 - `stripe-unsupported-countries.csv`: 25 non-sanctioned countries absent from Stripe's Global availability page (read 2 Dec 2026), with US LLC year-one costs and country guide URLs.
 - `stripe-unsupported-countries.json`: the same 25 countries plus all 51 countries Stripe lists as supported.
 
+## Already have a quote for your first US company?
+
+Ask the seller for the total for the first 12 months and for a normal renewal year. Keep the written quote and identity documents private.
+
+- Does the seller submit the formation filing? Which state fees does the price cover?
+- Does the package include the EIN application and operating agreement? Who sends the application?
+- What will the registered agent and mailing address cost next year?
+- Does the seller actually file the annual report and any federal forms you need, or only remind you when they are due?
+
+[Compare formation services for the same state and company](https://llcformation.cc/services?utm_source=github&utm_medium=readme&utm_campaign=formation-quote#check-an-offer). Add missing services and state fees once to each offer. Compare year one plus two annual renewals. Keep the offer you have if it ties or beats the full cost of the same work. If the renewal is unknown, get it in writing first.
+
 ## How a total is added up
 
 Year one is the state's filing fee and the first year of its report and any tax owed whatever the income, the service's cheapest plan by list price, its registered agent for the first year, and the EIN for a founder without a US Social Security number (free from the IRS by fax or mail when the plan does not include it). Each year after is the state's yearly fees, a plan that renews and the agent's renewal. A price the service does not publish leaves the total empty rather than guessed.
