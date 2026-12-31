@@ -1,3 +1,8 @@
+<!-- Q1-2027-INFRA-BANNER -->
+> **Jan 1 to Jan 15, 2027 Verified Formation, Standalone Registered Agent & Virtual Mailbox Stack (Updated Dec 31, 2026):**
+> Interactive 30-country & 9-state matcher: [GitHub Pages](https://founden-bot.github.io/us-llc-fees-2027/q1-2027-non-us-llc-stack.html) · [Hugging Face Space](https://huggingface.co/spaces/llcformation/q1-2027-non-us-llc-launch-stack) · [Latest Release](https://github.com/founden-bot/us-llc-formation-services-prices/releases/tag/q1-2027-formation-agent-mailbox-prices).
+> Direct live comparisons: [Jan 1, 2027 LLC Launch Stacks](https://llcformation.cc/jan-1-2027-llc-stack?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Standalone Registered Agents ( to /yr, incl. Venture Vault)](https://llcformation.cc/registered-agents?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [US Virtual Mailboxes (from .99/mo)](https://llcformation.cc/non-us-founders/us-business-address?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Shared Mailboxes](https://llcformation.cc/shared-business-mailbox?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Cart-Verified 2027 Codes](https://llcformation.cc/promo-codes?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull).
+
 # US LLC formation services: prices for founders outside the US
 
 ## Questions answered with dated figures (December 27, 2026)
