@@ -206,6 +206,13 @@ LLCformation.cc compares published fees and prices. It is not a law firm, an acc
 - `service-5yr-summary.csv`: all 21 formation services with verified Year-1, annual renewal, and 5-year Wyoming LLC and Delaware C-corp totals for non-US founders, plus direct links to each provider's [2027 fee breakdown](https://llcformation.cc/services) and [2027 legit & renewal review](https://llcformation.cc/services/doola/review).
 - **Public REST API & OpenAPI 3.1 spec:** `https://llcformation.cc/api/v1/openapi.json` (`GET /api/v1/states`, `GET /api/v1/states/{state}`)
 
+## Moving a business or changing its US mailbox
+
+A new mail center can approve you while a bank card or tax notice is still heading to the old address. Check the address with the sender before cancelling. If the center is closing, ask who has stored mail and where the next delivery will go.
+
+- [Check the dates for your move](https://llcformation.cc/switch-virtual-mailbox?utm_source=github&utm_medium=readme&utm_campaign=mail-change). Compare published approval times, enter a confirmed start date and see whether an expected letter could arrive after you lose access.
+- [Business mail checklist (CSV)](mail-change-checklist.csv). Download a private working copy to track dates and confirmations for your bank, IRS, state, payroll provider and other senders. Keep completed copies off public repositories.
+
 ## December 2026 / 2027 Updates (New Mexico, StartFleet, & US Virtual Mailboxes)
 
 - **US Virtual Mailboxes & CMRA Dataset (`us-virtual-mailboxes-2027.csv`):** 7 verified US business address providers (iPostal1, Traveling Mailbox, VirtualPostMail incl. TruLease commercial office leases, PostScan Mail, US Global Mail, Anytime Mailbox, Earth Class Mail / LegalZoom Virtual Mail) with Form 1583 and non-US acceptance rules. Interactive comparison: [US Business Address for Non-US LLCs (2027)](https://llcformation.cc/non-us-founders/us-business-address?utm_source=github&utm_medium=repo&utm_campaign=us-llc-2027).
