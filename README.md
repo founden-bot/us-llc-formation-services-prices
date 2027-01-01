@@ -1,7 +1,7 @@
 <!-- Q1-2027-INFRA-BANNER -->
 > **Jan 1 to Jan 15, 2027 Verified Formation, Standalone Registered Agent & Virtual Mailbox Stack (Updated Dec 31, 2026):**
 > Interactive 30-country & 9-state matcher: [GitHub Pages](https://founden-bot.github.io/us-llc-fees-2027/q1-2027-non-us-llc-stack.html) · [Hugging Face Space](https://huggingface.co/spaces/llcformation/q1-2027-non-us-llc-launch-stack) · [Latest Release](https://github.com/founden-bot/us-llc-formation-services-prices/releases/tag/q1-2027-formation-agent-mailbox-prices).
-> Direct live comparisons: [Jan 1, 2027 LLC Launch Stacks](https://llcformation.cc/jan-1-2027-llc-stack?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Standalone Registered Agents ( to /yr, incl. Venture Vault)](https://llcformation.cc/registered-agents?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [US Virtual Mailboxes (from .99/mo)](https://llcformation.cc/non-us-founders/us-business-address?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Shared Mailboxes](https://llcformation.cc/shared-business-mailbox?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Cart-Verified 2027 Codes](https://llcformation.cc/promo-codes?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull).
+> Direct live comparisons: [Jan 1, 2027 LLC Launch Stacks](https://llcformation.cc/jan-1-2027-llc-stack?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Standalone Registered Agents](https://llcformation.cc/registered-agents?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [US Virtual Mailboxes](https://llcformation.cc/non-us-founders/us-business-address?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Shared Mailboxes](https://llcformation.cc/shared-business-mailbox?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Cart-Verified 2027 Codes](https://llcformation.cc/promo-codes?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull).
 
 # US LLC formation services: prices for founders outside the US
 
@@ -205,6 +205,18 @@ LLCformation.cc compares published fees and prices. It is not a law firm, an acc
 
 - `service-5yr-summary.csv`: all 21 formation services with verified Year-1, annual renewal, and 5-year Wyoming LLC and Delaware C-corp totals for non-US founders, plus direct links to each provider's [2027 fee breakdown](https://llcformation.cc/services) and [2027 legit & renewal review](https://llcformation.cc/services/doola/review).
 - **Public REST API & OpenAPI 3.1 spec:** `https://llcformation.cc/api/v1/openapi.json` (`GET /api/v1/states`, `GET /api/v1/states/{state}`)
+
+## Can you activate a US mailbox from abroad?
+
+A passport can prove who you are. Bring a second document in your name showing the same home address as USPS Form 1583. A current lease is one option. The form leaves out bank statements and utility bills.
+
+**If you have never lived in the US**, ask the Anytime Mailbox center whether its OneNotary invitation includes biometric verification for Form 1583. That option works without a US address, US credit history or Social Security number. Start in the mailbox portal on a computer. Have your smartphone ready for the passport and selfie check. OneNotary lists a foreign passport and separate proof of address for this form.
+
+**At Traveling Mailbox**, the setup guide describes a Zoom call with staff. The terms require customers abroad to use a US embassy, consulate or authorized online notary. Confirm which procedure applies to your LLC and what it costs before subscribing.
+
+**If the mail center uses Proof**, its standard check can still require a previous or current US home address even without a Social Security number. Ask the center, “Will you request a Verification of Fact for Form 1583, or a standard acknowledgment?” Proof waives the US address and credit history requirements for the first option.
+
+[Check ID and video requirements for your location](https://llcformation.cc/usps-form-1583?utm_source=github&utm_medium=readme&utm_campaign=mailbox-activation). Choose document types only. Keep names, home addresses, ID numbers and files off the comparison site and out of GitHub.
 
 ## Moving a business or changing its US mailbox
 
